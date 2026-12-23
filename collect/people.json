@@ -1,0 +1,13 @@
+{
+ "mla": {"id":"m-vincent","name":"M Vincent","role":"MLA","seat":"Kovalam","house":"Kerala Legislative Assembly","party":"Indian National Congress",
+  "prs_past":"https://prsindia.org/mlatrack/m-vincent-1","prs_now":"https://prsindia.org/mlatrack/m-vincent-2",
+  "affidavit":"https://www.myneta.info/Kerala2026/candidate.php?candidate_id=137",
+  "fund_page":"https://ads.kerala.gov.in/ads/dashboard/projects/280-mla","fund_api":"https://ads.kerala.gov.in/ads/dashboard/ajax_projects/280",
+  "name_ml":"എം. വിൻസെന്റ്",
+  "news":[["\"M Vincent\" Kovalam MLA when:1y","en-IN","IN:en"],["Kovalam constituency Vizhinjam MLA when:90d","en-IN","IN:en"],["എം വിൻസെന്റ് എംഎൽഎ കോവളം when:1y","ml","IN:ml"]]},
+ "mp": {"id":"shashi-tharoor","name":"Shashi Tharoor","role":"MP","seat":"Thiruvananthapuram","house":"Lok Sabha","party":"Indian National Congress",
+  "prs_now":"https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor","sansad":"https://sansad.in/api_ls/member?loksabha=18&page=1&size=10&locale=en&searchText=Tharoor",
+  "affidavit":"https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313",
+  "fund_page":"https://youthpower.in/mp/shashi-tharoor",
+  "news":[["\"Shashi Tharoor\" Thiruvananthapuram when:180d","en-IN","IN:en"]]}
+}

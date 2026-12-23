@@ -1,0 +1,743 @@
+{
+ "files": [
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_220626_cm_(1-122).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_010726_cm_(1416-1525).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_220626_health_(123-222).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_010726_health_(1526-1600).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_220626_food_%20(223-256).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_010726_food_(1601-1621).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_220626_lsgd_(257-307).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_010726_lsgd_(1622-1678).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_230626_home_(308-395).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_230626_industries_(396-461).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_230626_electricity_(462-529).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_230626_cooperation_(530-599).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_240626_scst_(600-684).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_240626_forest_(685-748).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_240626_water_(749-842).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_240626_fisheries_(843-886).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_290626_pwd_(887-997).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_290626_gedu_(998-1067).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_290626_rev_(1068-1127).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_290626_tourism_(1128-1187).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_300626_agri_(1188-1238).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_300626_hedu_(1239-1292).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_300626_sports_(1293-1327).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_300626_transport_(1328-1381).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/u_300626_labour_(1382-1415).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/s_220626(01-30).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/s_010726(151-180).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/s_230626(31-60).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/s_240626(61-90).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/s_290626(91-120).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 1,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_1/qns/html/s_300626(121-150).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_121026_cm_(1-142).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_261026_cm_(1756-1930).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_121026_health_(143-250).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_261026_health_(1931-2059).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_121026_food_(251-284).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_261026_food_(2060-2097).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_121026_lsgd_(285-344).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_261026_lsgd_(2098-2172).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_131026_home_(345-473).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_271026_home_(2173-2278).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_131026_industries_(474-541).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_271026_industries_(2279-2347).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_131026_ele_(542-627).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_271026_ele_(2348-2444).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_131026_cooperation_(628-700).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_271026_cooperation_(2445-2515).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_141026_scst_%20(701-788).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_281026_scst_(2516-2590).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_141026_forest_(789-854).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_281026_forest_(2591-2662).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_141026_water_(855-970).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_281026_water_(2663-2772).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_141026_fisheries_(971-1050).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_281026_fisheries_(2773-2845).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_151026_pwd_%20(1051-1178).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_291026_pwd_(2846-2950).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_151026_gedu_(1179-1261).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_291026_gedu_%20(2951-3058).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_151026_rev_%20(1262-1345).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_291026_rev_(3059-3150).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_151026_tourism_%20(1346-1417).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_291026_tourism_(3151-3204).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_161026_Agri_(1418-1479).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_161026_Hedu_(1480-1552).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_161026_sports_(1553-1627).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_161026_transport_(1628-1712).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/u_161026_labour_(1713-1755).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/s_121026(01-30).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/s_261026(151-180).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/s_131026(31-60).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/s_271026(181-210).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/s_141026(61-90).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/s_281026(211-240).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/s_151026(91-120.html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/s_291026(241-270).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 2,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_2/qns/html/s_161026(121-150).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_301126_cm_(1-127).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_071226_cm_(1576-1722).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_301126_health_(128-223).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_071226_health_(1723-1806).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_301126_food_(224-261).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_071226_food_(1807-1836).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_301126_lsgd_(262-317).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_071226_lsgd_(1837-1921).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_011226_home_(318-429).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_081226_home_(1922-2023).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_011226_industries_(430-487).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_081226_industries_(2024-2066).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_011226_ele_(488-571).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_081226_ele_(2067-2156).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_011226_cooperation_(572-628).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_081226_cooperation_(2157-2231).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_021226_scst_%20(629-721).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_091226_scst_%20(2232-2316).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_021226_forest_%20(722-781).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_091226_forest_%20(2317-2390).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_021226_water_%20(782-864).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_091226_water_%20(2391-2466).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_021226_fisheries_%20(865-926).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_091226_fisheries_%20(2467-2538).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_031226_pwd_(927-1027).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_101226_pwd_(2539-2624).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_031226_gedu_(1028-1112).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_101226_gedu_(2625-2726).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_031226_rev_(1113-1183).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_101226_rev_(2727-2806).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_031226_tourism_(1184-1237).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_101226_tourism_(2807-2863).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_041226_agri_(1238-1311).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_041226_hedu_(1312-1369).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_041226_sports_(1370-1427).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_041226_transport_(1428-1510).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "u",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/u_041226_labour_(1511-1575).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/s_301126(01-30).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/s_071226(151-180).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/s_011226(31-60).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/s_081226(181-210).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/s_021226(61-90).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/s_091226(211-240).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/s_031226(91-120).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/s_101226(241-270).html",
+   "fetched": "2026-12-22"
+  },
+  {
+   "session": 3,
+   "kind": "s",
+   "url": "https://niyamasabha.org/codes/16kla/session_3/qns/html/s_041226(121-150).html",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "failed": []
+}

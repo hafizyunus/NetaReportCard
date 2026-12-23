@@ -1,0 +1,221 @@
+{
+ "id": "m-vincent",
+ "name": "M Vincent",
+ "role": "MLA",
+ "seat": "Kovalam",
+ "house": "Kerala Legislative Assembly",
+ "party": "Indian National Congress",
+ "now": {
+  "source": "https://prsindia.org/mlatrack/m-vincent-2",
+  "fetched": "2026-12-22",
+  "sessions": [],
+  "debate_list": [],
+  "question_list": [],
+  "bill_list": [],
+  "no_data": true
+ },
+ "past": {
+  "source": "https://prsindia.org/mlatrack/m-vincent-1",
+  "fetched": "2026-12-22",
+  "period": [
+   "01-06-2021",
+   "24-02-2026"
+  ],
+  "attendance": {
+   "value": 97.9,
+   "national": null,
+   "state": 89.6
+  },
+  "questions": {
+   "value": 1149.0,
+   "national": null,
+   "state": 879.5
+  },
+  "sessions": [],
+  "debate_list": [],
+  "question_list": [],
+  "bill_list": [],
+  "no_data": false
+ },
+ "affidavit": {
+  "source": "https://www.myneta.info/Kerala2026/candidate.php?candidate_id=137",
+  "fetched": "2026-12-22",
+  "cases": 20,
+  "assets": "42,99,573",
+  "liabilities": "1,01,32,430",
+  "education": "Graduate Professional",
+  "charges_brief": "Brief Details of IPC / BNS 2 charges related to House-trespass in order to commit offence punishable with imprisonment (IPC Section-451) 1 charges related to Voluntarily causing hurt to deter public servant from his duty (IPC Section-332) 1 charges related to Punishment for criminal breach of trust (IPC Section-406) 1 charges related to Stalking (IPC Section-354D) 1 charges related to Sexual harassment (unwelcome physical contact,advances,demand,request for sexual favours, showing pornography, sexually coloured remark) (IPC Section-354A) 1 charges related to Assault or criminal force to woman with intent to outrage her modesty (IPC Section-354) 1 charges related to Whoever commits rape repeatedly on the same woman, shall be punished with rigorous imprisonment for a term which shall not be less than ten years, but may extend to imprisonment (IPC Section-376(2)(n)) 1 charges related to House-trespass in order to commit offence punishable with imprisonment for life (IPC Section-450) 1 charges related to Abetment of suicide (IPC Section-306) 1 charges related to Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment (IPC Section-511) 1 charges related to Cheating and dishonestly inducing delivery of property (IPC Section-420) 1 charges related to Joining or continuing in an unlawful assembly, knowing that it has been commanded to disperse. (BNS Section-189(3)) 16 charges related to Punishment for Being member of an unlawful assembly (IPC Section-143) 15 charges related to Punishment for Rioting (IPC Section-147) 15 charges related to Every member of unlawful assembly guilty of offence committed in prosecution of common object (IPC Section-149) 11 charges related to Danger or obstruction in public way or line of navigation (IPC Section-283) 3 charges related to Rioting, armed with deadly weapon (IPC Section-148) 2 charges related to Assault or criminal force to deter public servant from discharge of his duty (IPC Section-353) 1 charges related to Joining or continuing in unlawful assembly, knowing it has been commanded to disperse (IPC Section-145) 1 charges related to Punishment for voluntarily causing hurt (IPC Section-323) 1 charges related to Dishonestly (IPC Section-24) 1 charges related to Mischief causing damage to the amount of fifty rupees (IPC Section-427) 1 charges related to Acts done by several persons in furtherance of common intention (IPC Section-34) 1 charges related to Being member of an unlawful assembly. (BNS Section-189(2)) 1 charges related to Every member of unlawful assembly guilty of offence committed in prosecution of common object. (BNS Section-190) 1 charges related to Disobedience to order duly promulgated by public servant (BNS Section-223) 1 charges related to Causing danger or obstruction in public way or line of navigation. (BNS Section-285) ",
+  "pending_text": "Cases where Pending Serial No. FIR No. Case No. Court LAW / Section Type IPC/BNS Sections Applicable Other Details / Other Acts / Sections Applicable Charges Framed Date on which charges were framed Appeal Filed Details and present status of appeal 1 Cantonment P.S. Crime No.253/2022 JFMC III IPC 143, 147, 149, 283 Sec.4(2)(f),5 KEDO and Sec.77B KP Act No No 2 Cantontment P.S, 144/2023 CC 1401/2025 JFMC III, TVPM IPC 143, 147, 149, 283 SEC 39, 121, 77B KP ACT No No 3 Cantontment P.S, 1124/2023 CC 1396/2021 JFMC III, TVPM IPC 143, 147, 149, 283 Sec.77B, 39, 121 KP Act No No 4 Cantontment P.S, 1373/2023 CC 442/2024 JFMC III, TVPM IPC 143, 147, 148, 149, 332, 353 Sec.3(2)(e) PDPP Act No No 5 Museum P.S, 894/2021 CC 1346/2021 JFMC III, TVPM IPC 143, 147, 149, 283 Sec.4(2)(e) R/W 5 KEDO No No 6 Kovalam P.S, 320/23 CC 407/2023 JFMC VII, NTA IPC 143, 147, 149, 283 No No 7 Vizhinjam P.S, 1876/15 CC 388/2018 JFMC VII, NTA IPC 143,145,149,283 Sec.38 R/w 121 KP Act No No 8 Vizhinjam P.S, 488/2016 CC 875/2022 JFMC VII, NTA IPC 143, 147, 149 Sec.39 R/w 121 KP Act No No 9 Thiruvallam P.S, 1477/21 CC 1966/2021 JFMC II, NTA IPC 143, 147, 149, 283 No No 10 Thiruvallam P.S, 1467/21 CC 2005/2021 JFMC II, NTA IPC 143, 147, 149, 283 No No 11 Balaramapuram P.S, 940/17 SC 1776/2022 SUB, NTA IPC 294(b), 506(i), 511, 306, 450, 451, 376(2)(n), 354, 354A, 354D No No 12 Balaramapuram P.S, 937/12 CC 898/2019 JFMC III, NTA IPC 143, 147, 149, 294b, 323 No No 13 Kanjiramkulam PS,1163/2025 CC 173/2026 JFMC III, NTA BNS 189(2), 189(3), 190, 223, 285 No No 14 Kattakada P.S, 59/2022 CC 450/2025 JFMC, KTKDA IPC 406, 420, 24 No No 15 Museum P.S, 101/2005 CC 307/2020 JFMC IV, TVPM IPC 143, 147, 149, 451, 353 Transferred from ACJMC, Ernakulam Yes No 16 Vizhinjam P.S 1467/2013 CC 355/2018 JFMC VII, NTA IPC 294b, 506(i), 427, 34 Yes 13 Mar 2026 No 17 Museum P.S 561/2020 CC 157/2021 JFMC III, TVPM IPC 143, 147, 149, 283 Sec.4(2) 5 KEDO No No ",
+  "convicted_text": "Cases where Convicted Serial No. Case No. Court LAW / Section Type IPC/BNS Sections Applicable Other Details / Other Acts / Sections Applicable Punishment Imposed Date on which convicted Appeal Filed Details and present status of appeal 1 CC 1654/2013 JFMC III IPC 143,147,148,149,283 Sec. 38/52 KP ACT Fine Rs.1450/- 04 May 2019 No 2 CC 300/2020 JFMC IV IPC 143, 147, 149, 283 Sec.39/77B KP Act Fine Rs.500/- 04 Feb 2025 No 3 CC 452/2023 ACJM IPC 143,147,148 Fine Rs.1000/- 16 Feb 2023 No "
+ },
+ "news": [
+  {
+   "date": "2026-12-07",
+   "title": "തിരുവനന്തപുരം കൊടിനട - വഴിമുക്ക് റോഡ് നാലുവരിപ്പാതയാകും; 25 കോടിയുടെ പദ്ധതി, വീണ്ടും ടെൻഡർ ക്ഷണിക്കാൻ സാധ്യത",
+   "outlet": "Samayam Malayalam",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQnJRb3Raa0ZZS1Y1dGh3LUFIcy05TjBLbk9HYzY0NW1XQnRJVnAzbTFFS1BzV1p2bDE5ZlRzaG43ZHBlS0JET2ZwS0pibzFMaW5VN21qc1hrMkh5eFdoQ0M1YVF6aWF6Zm1mV0lFQ183eEFPQktUemZKZExjRDdIdEptbnlic3lnOXRwbUFhT2tibkZIQnV5d3NTWURObTIxeXhHNTlmOHkzWVRMMlRfV2tSMnV3MExITVJBM0lTQ0JPVG0yOXpuRHc0aXNRRHpmQ0HSAdcBQVVfeXFMTnAtS0R6eDd3ckJRa3dCU0hTekRhbVRvclhjOUw0bXZvcmJZN2s2NFQ2b1BSZmZ4MS14RndmR3VKZnpnRTdVbUNJaTVLR1I3cTFYZnpZR3N6eXhjQnp5ZDdKSmtSX3padC1rTDhDcU1teWJiemJaT3E3WFF0M1RBUVkwWDl6Q3JiVFlrZi1fUjRhdk80U0VzTi15a1NnSWN1VEZoWENOOFFlU2ZiU3daVTgzNWNaRVpYd0RoRHZySFZkQlRpczhRNElZS01rVWdkS0dMSnNIcjA?oc=5"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "'പുല്ലുവിളയെ വിനോദസഞ്ചാര കേന്ദ്രമായി വികസിപ്പിക്കും': ഏഷ്യയിലെ ഏറ്റവും വലിയ 'പിയാത്ത' ശില്‍പം കോവളം പുല്ലുവിളയില്‍ ഉദ്ഘാടനം ചെയ്ത് മുഖ്യമന്ത്രി",
+   "outlet": "Jaihind News",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMkZwN29YX25tTkFiS1F4eUFCWkRyLXFHMjVxRHk1bndvaXhDZHMybFYxTnVWSEV6YVZKcHFSZTVsS3VpV0ZEdFp2MlRuZlJtak04WHA1UlF2WE4weVVQSUE0SS1xblRuV25jS1BqWU1Cd3JuUzdvRzFyOUJxcWpZTTBKOHQ4TG8?oc=5"
+  },
+  {
+   "date": "2026-07-13",
+   "title": "Only one INTUC union allowed per institution, says national secretary",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0E0N09IN3JLNGJKZk5nVXk0ZW4xUTdsbVVDUVZ1LUtYQ1FmSkpxaHRZcjc5NjhTeFY5WktSaVZmNkY5Y1FnaF81RjBRMDlTNGN1bjNDVjk1YXp2cTRHWWRtckFVamw4WnZUTzZ1cW9FTUZvUnFOZWdFYklGYjFPOTUzZGVpSDVDalJfYzFHRV9IZ0wtUlIteHE5bkJQTVdBX09ObHZJUjR5dWRXT2NBcXdKa19ERUJnajE3cWs1Rlo4OHpkVGExZEN4RU9nQ0ctSDdnUnB30gHjAUFVX3lxTE5FVTU1SnFtUlQ1ZEszdXdvWDAyVjF1MmFwV3VuYVpKOTlTV01nb2ZRbVBCaVR3azJpRmlSVURycUMySlk2cGdtYmFCa1E1UzJuNDZPUmptODhBTXY2TjRhVDBFZmx4VEwycGJSZnd1d0RIZWhOdkg3UlNTelozRGtLdnlqa2ZkUGl1Q3RRM3V5azNwb3RMSUdqVFFmNXpCRVpjMkJDUmxFNXZRbmpKUWNwSDcwbHU4RGk2OVEzV2RzTXY3RHl3V3R3VW9IVXVsV2U2emgydTkwQlM3MnFSQ3VMZmhB?oc=5"
+  },
+  {
+   "date": "2026-06-07",
+   "title": "State clears Rs 3,200cr for ring road land acquisition",
+   "outlet": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbGQxTm9rV1BIZEV3aHI0RFVwbW1UczM0RlBqd21ISmwybE42R2c4dGVWVmMtV3BaWGFjUzdRSnF5bVU5ZkR6RlNOcU1RMzJlNTBBTFBQZm8wTmt6RWtMZ1NOM1hpT2hkU212UVhlNkFzUXZoUGdlbF9HMWJ0LTdXMWdBUDBheUdJc1VWYVJoTGFIODJYdVZrNHptN21MbXBETWVuMGY4WWV5UjhWMXJ3WV9hNE1CRXo5LUE3Y1BrcDZBSXYzbmh6UUxKejZKU0ZRQzYyRXJB0gHbAUFVX3lxTE5YbkZTbHl3QUFjWUE2bVNCcVRSR2R1dnBLT2ExaXB1b2s4WHNLellfNldIRDc3cm1HSlNKdG1vNUpqazRfVjMzLTNpWndHcFpaSHJ1cW5uYW9iVm5WYzl0b2w5M2I1ZWVvWEh1WnNqOUxGS3RnUnlKQkFHLTItVFVkZnpGXzhCV3hsQ2dReWx4TnFnZl9wbHp0X2x0SjVlb3luS3JxS2FtQ2lQQTdNNmtoa3VSOEZfX084el95R1BnR1RvbDNXaDFOSEpmcDJXZ2h5NDllU1l6c3RxWQ?oc=5"
+  },
+  {
+   "date": "2026-06-02",
+   "title": "War of words in Kerala Assembly over Vizhinjam port project",
+   "outlet": "Metro Vaartha",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3pLdmxqX3pPZkQtZEhlRU0tbFRxc1lEMHdtRWJwQUoyTjl1dkJKQjlLbThuNjJ5bmU1dURjUHpHZHlFYmhhQ3Ata0ZEUFlPM2JqN2NCQzNXRHJGTFFrS1Y3Vy1vUzNscllNd3dsODNYR1oyRTk2M3pVYVFjc3d5a1Nfb1U3ejVZZkswZ3M3SkM0azBWWHR1bWoyLS1RQXQ0ZFdoMEMta9IBtAFBVV95cUxNV242T01Tdl9weE1TLWhmZ2U2Qk5Mc0hkcHFmdHRlREVxTGpmV1pYX2JDWF9jWkJVdnJMdHgtVUhJNEVGYUVvbVhTa3dHZ3U2RzdDdWpzZlFoV0hhMHY1b1B2dTNwQUxFbnZOYUpIamM0TmFnSVYyNEJGbHRBYTBzdXBPSlRwT2RxejhneVJXeW5NM2lsaU4teU53enBDTDNKV2M3ckdaSzJhdHpneG9QYWFFMno?oc=5"
+  },
+  {
+   "date": "2026-05-05",
+   "title": "Kerala election results: Kovalam re-elects M Vincent",
+   "outlet": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWm1qMllBSGFIQUQzWHhrVUZOMWhLY0hmSkN4Z2NnT29uSno1TENaNWFoTFMyX3k5eGpSSWFGVEtzY1hCbEJVWmtmUGczSzJlTmJmeFh6T01pdXgxVDExYjZuWmIxY0tiYzg2MzNjS25TeHBiWE1ZMmJNSEt4bmc3cFVDQ1BHT1VEekhISHpHeUI5OHY4VGh0ZXBrbHUtWEY5VGfSAacBQVVfeXFMT2VvRXRZMExoQk1sQ1NmX28temo2ekZDeVF4SThUSDBFZ3hIVU54M0xXelJ6SFpmSmlsX0ZacUhvcTlDVzBFUVBWNGRxTWpGOVJfSVRrZTRWejJjSDJ3SmRfNFIyR1RuVmR0blc1aTJ4cXdKMkVTNmZ4M1RhX0hjbjRFeFJjZmdUQ2l4dVdiWnVHZEotQVJ5bDIzNndzbEJlOExQeG8xWnM?oc=5"
+  },
+  {
+   "date": "2026-05-04",
+   "title": "2026 തിരഞ്ഞെടുപ്പ് ഫലം ഹൈലൈറ്റുകൾ: INC സ്ഥാനാർത്ഥിയുടെ അഡ്വ. എം.വിൻസെന്റ് വിജയിച്ചു",
+   "outlet": "News18 Malayalam",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM3Y5TWtOb1lzbGxwdW9NNG0wR2R1dzhWMERjYUMzUS14YVJNZ1UxVEZ3VFp6RGhNMWFLV1Zac3VweEFpY3NZcTBWMGduT1dTV3Mzbkk0bHN4bF9iTjd5WTZsYnlmUEh3UVpUZjZ6TE9jcGFCclRKdFNzZmpkeWp4ZlpnSi1iQlZxZUpFejNIbTB5NXVtaGRDTFJ0UTBNOWM1dEw3N2xSaDlOOExiZThqVlFKN2Z0MDl4WXRTcHBn?oc=5"
+  },
+  {
+   "date": "2026-04-05",
+   "title": "Coastal issues dominate Kovalam race as M Vincent holds edge",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUZ4bUY5R2RNZk9TQld5cjk5YWlhaXV6M0k4ZjJ0WEpLTUQ1eHBDVk5BcGZkRDRQY2U5UFJvWm96MXBDaG5ieHBkdndRU0hlOEdaa0pyWUFZNXBkZXl0MkI4cWdGTWFlSk5mNjdzci1IUkI3T3BtSHUtVGM5YjNsZ3VaR1BJaGVLSUJVQ29yTy1adWp3SGZkNEtKODU3NFhLNlBYUVlsYnJDcVBGQ0kyaUtDMjNLNExXd2ZveW5TdENWcEtBaFV1M2NJM3jSAdoBQVVfeXFMTUVGOEMyNkk4bTgzaE5BaWgxNlRGS1ZUYm5ET0E1dnRkeklKZjJSZWJXM2NaejQyVXYyVS01U09mMEhRdVBQckJIeWFHMDhzZk5kRnZVbFdTZjdmNTdhQXJBd0hMU1BMREdZV3BhVWxXQ1NBb1VaaUliMk9KRnlBSjJuZkk2UE8zTGR0YWRjVmtCejRXQlNMMExubVlvRU5IWkpTdUFFQURVZnhfRENPUWlKbUtjRC00SDZEWjYzam9XT3BGajFqV3JuZFdIMkxxanlHb19CUXNnN1E?oc=5"
+  },
+  {
+   "date": "2026-02-11",
+   "title": "Kerala government tenure nears end; Rs 93-crore Kovalam project remains in limbo",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZXNyVzhfM3JwTmViNEphTFY0aTBoNkF6a0ZzTTc2NWd5bXUwdlJad0dSOTFSY3M4c2t4U2Fid3NNVEE1RjBZckM2SHlaOU9DdGdjRE81UE5zWXZSTWEweTFQX2tuYlZKd3NmX0czYnZibTNPRkUwU1c3dDNDd09ua2xySGRveVBhZy03aWRmcjZWV1VqN1E1QlpRQk41Tm5obTU4SEZwRHdBMlJhY25yQVR1SFgtNjlOQl9ZS1E5UENidklHRzFRR25lVlM2NHhLNmw0WGlVRXdIbHpTY3VOZzd3U1nSAfIBQVVfeXFMTTRqcFdFRGFRUEZMb1d0RlVoa0NHeU1BLW80RHcya3FWbHUwdlZ0WkJSdTNNSUZ2ZnZubTlZZHpIRHB5ZjR1ZVVBZDk5NEthYXUyRW5MNEdwMWpmMW9pTnBOYzBobVhFVHM4cHc4N3JhT0F2T0NraklaN1JQZzQtY0FWRHlrNmFqMVlXU01vYnVUY1ZadVZoSVpqNk01aUNEa1BCcHMwSTd2cmp2N1JqTEFPYk9Fb2FtMV9PWjJXTTBoQW90anBoQUQzRERUc21oVVlleXRQV3ZrT2dPWHRUTHdST0xjS3JmSkw1eER3Q21MeWc?oc=5"
+  },
+  {
+   "date": "2026-01-25",
+   "title": "With political winds in its favour, Congress seeks to take Thiruvanthapuram by storm",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcUlpUl95a0M2MjZja0VKeXJNVGtHcDZ5YVJmaHlwNnJXdThaYWZ0Vjh4ZThMQTY1VC1Zdko0MzhHN3pBNTZkVHhfdnFwRDcyeVpzM2E4OTdycXJCVkduM1NrUFFlWUlPRkU2Ullya3hzOVZPX29pb0Q5REtHSkNtSWRWUGYtNmxFMlNzcFdHbmw3bE9GTlUwNWxLalh0ZmpGNVkwQ19ZLXFaRk5QMjV1YlpHSEpncDNkeFF3VjdRVXR4akh5NFdjYVdFSmlWT3JMR1podmYwa1V1UdIB5wFBVV95cUxQUlFBQ3VSeGUwZVo4ckkwNjFSSWV4Vm4xUnk5dVR4bmg5WExuTUpqbC0xY3JBRGp3ZlZjUHBNMk1iRG1RZjJWb3hjdk9IQXhORVJ1emQ0RnNFQjFaMHNTVUdkaTFFNDhjbmJmUklRc2ZfWlptRHYxc2ZtZWN2VGdFT3VaZWhpNExDZ3drUzdZNUFzMHBiZ1BjcHlPZThoLXYteUhnSUNfRTRZWnIyV3FmOXA1cFZBenlVWHhIQkFkNDRtWkFXWTRlYUpseWwtSHB5MHMzUTZVWk5CQW5xNU1yM0NqN3A4NFk?oc=5"
+  },
+  {
+   "date": "2026-01-25",
+   "title": "Fronts vie for Vizhinjam credit during launch of phase-2 work",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTRmYmdFUkpCbExJRVVvVVExWHh3ZWVDUDZNb0taTFlteHh4elVpY2QtUFpWMHA4QzJBMnB2dlhxX2JIWXdGMzVvSUxzRHY1TlVweVRNbzFmUjdRSGhlQUVkS2NkQzJjQmNvRHktUGo0bVF4c01KQkRsOW5UX0RvczNRTE9ES0VjVUt2RFR3MHdkdnRUMGJaUm9BemRITGJrdjZxanh0Qzg2SEVCWExGeUVqM1ZSRzVQMndkLdIBygFBVV95cUxPRVVGdkltOENlNkFpVTUwWlhoNVJPa3Y1Vmk5cXVibFhVMnhRam16aHQ1R0liYzF3WThUd3YxWWJWcnAydTI2eEpvZkFYU3hldDRRUGdNWTVWVFpoTGlkR0ZWdGd0ZV9kdnh0TWM0Z284YXNKbk9MSDdvSmduMkJ3T0lnZTU5S0szaUgweHRFaWYwTDczU1hDTXkyRXdKY1hfYVZvQU9TT083X2QzQ1NaVWgxRU9LZ3p5TlFWTkJIWWZ1WkZSNWVydC1B?oc=5"
+  },
+  {
+   "date": "2026-01-03",
+   "title": "Congress set to renominate most\nof its sitting MLAs for Kerala assembly polls",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUkxMd3VpV2VsN2FWQkRuclFOanVWTDkwR1l3OUozVThpemE3ZFl6NXN3a1paMU16by1sUVpDRUZ5MFUzVWZzdWRocFNvTGpFYTFsdV9rYkQwZ2piRExtbzg0NHE4c2RFYTd4VTlaajZmMjk3RkdoeUZEaW9vQkc2YjZ6YWhkclZwSlBYZVgzbS1tZU5haHNTT2plblBwZWdiS2RfZVJtM1BvTnZ0THhvOHZBVFVXVWM3Q3ZvTThUeXkyMjZ1XzlZQk5pT01jVlU2VGfSAd8BQVVfeXFMUENRRzF4WDRpVXJfRDdTbDZoRE1mc1lnUFNlaU1jY0RXSmhncGJGaFdCaTIweENBdWhSdFlrVW1nTVRZUzlOZUpCdGdaQjc5NWNveXJxcUxuYTVTM3FKMnJpbE4tNzk4TXBUZVJBN19jdXhwLTNXUjBjZmJVdmVJa1dwMWRraFRuNERxSEI0ZnRjZHMzRUstbW9RYnVGWHZOOVp6MjZDczNEcVdwd3haNURXUzZYaFhpR1FoSTlaaFlEVFRkN1IyeXNNT3pzeXZUbXZhc3FKWGFUa1BNY1B6UQ?oc=5"
+  },
+  {
+   "date": "",
+   "title": "[withheld]",
+   "outlet": "",
+   "url": "",
+   "withheld": true
+  }
+ ],
+ "fund": {
+  "source": "https://ads.kerala.gov.in/ads/dashboard/projects/280-mla",
+  "works": [
+   {
+    "pid": "3059",
+    "name": "Thrippallor Kshethram Chirathalavilakom Ela road side wall construction, metalling and tarring in Venganoor grama Panchayath",
+    "year": "2016-2017",
+    "cost_lakh": 12.35,
+    "dept": "LSGD"
+   },
+   {
+    "pid": "2957",
+    "name": "സമ്പൂര്‍ണ്ണ വെെദ്യുതീകരണം -കോവളം നിയോജക മണ്ഡലം",
+    "year": "2017-2018",
+    "cost_lakh": 35.0,
+    "dept": "Power"
+   },
+   {
+    "pid": "1892",
+    "name": "Construction of culverts in Adimalathura Beach Road in Kottukal GP",
+    "year": "2016-2017",
+    "cost_lakh": 10.0,
+    "dept": "LSGD"
+   },
+   {
+    "pid": "1891",
+    "name": "Construction of building for Ayurveda Dispensary at Kanjiramkulam junction in Kanjiramkulam GP",
+    "year": "2016-2017",
+    "cost_lakh": 40.0,
+    "dept": "LSGD"
+   },
+   {
+    "pid": "1889",
+    "name": "Metalling & Tarring of Kuzhivila- Charuvila -Mannoottukonam road in Kottukal GP",
+    "year": "2016-2017",
+    "cost_lakh": 45.0,
+    "dept": "LSGD"
+   },
+   {
+    "pid": "1887",
+    "name": "Metalling & Tarring of KS Road ( Kovalam Jn To Poonkulam ) with beam concreting on both side of the road in Venganoor GP",
+    "year": "2016-2017",
+    "cost_lakh": 95.9,
+    "dept": "LSGD"
+   },
+   {
+    "pid": "1885",
+    "name": "Construction of RCC Culvert across canal at Palappooru Pulimoodu -Mavuvila -Kalluvila and metalling of the road in Kalliyoor GP",
+    "year": "2016-2017",
+    "cost_lakh": 18.09,
+    "dept": "LSGD"
+   },
+   {
+    "pid": "1882",
+    "name": "Concreting of Peringamala-Nellivila -Kidangil Road in Kalliyoor Grama Panchayath",
+    "year": "2016-2017",
+    "cost_lakh": 11.0,
+    "dept": "LSGD"
+   },
+   {
+    "pid": "1343",
+    "name": "Installation of high mast /Minimast lights in 22 locations in Kovalam Constituency",
+    "year": "2016-2017",
+    "cost_lakh": 95.47,
+    "dept": "LSGD"
+   },
+   {
+    "pid": "1342",
+    "name": "Installation of smart class room in 15 Schools in Kovalam Constituency",
+    "year": "2016-2017",
+    "cost_lakh": 33.75,
+    "dept": "General Education"
+   },
+   {
+    "pid": "1338",
+    "name": "Purchase of School bus in Kovalam Constituency",
+    "year": "2016-2017",
+    "cost_lakh": 58.32,
+    "dept": "General Education"
+   },
+   {
+    "pid": "1335",
+    "name": "Purchase of Ambulance in Kovalam constituency in various LSGI",
+    "year": "2016-2017",
+    "cost_lakh": 92.41,
+    "dept": "General Education"
+   }
+  ]
+ }
+}

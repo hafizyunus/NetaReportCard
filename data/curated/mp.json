@@ -1,0 +1,13 @@
+{
+ "note": "Judgement calls made by AI (Claude) on 2026-12-22 from titles and headlines only. Edit freely; numbers never come from this file.",
+ "local_questions": ["MEMU Trains from Thiruvananthapuram", "Balaramapuram Handloom", "Construction Work halted at Nemom Terminal"],
+ "state_questions": ["SilverLine Project", "Integrated Paddy-Fish Farming in Pokkali Fields", "Concerns of Fishing Community over Greenfield Highway NH-744"],
+ "local_debates": ["Outer Ring Road (NH 866)", "include Thiruvananthapuram", "Brahmos Aerospace Thiruvananthapuram", "Institute of Space Science", "Vijayamohini Mills", "National Film Development Corporation", "Ananthpuri FM"],
+ "news": [
+  {"theme": "Thiruvananthapuram metro", "summary": "Headlines report him urging the Chief Minister to back a metro for the city and asking for underground stretches in congested areas. One report says the underground proposal could delay the project further.", "match": ["seeks underground metro", "urges Kerala CM for metro", "Urges Chief Minister To Back", "Metro underground proposal"]},
+  {"theme": "City infrastructure and central funds", "summary": "In October he discussed development projects with state minister CP John. Related reports say the state would seek central aid for the city's infrastructure.", "match": ["discusses key development projects", "Pursues Central Government Assistance", "seek Centre’s aid"]},
+  {"theme": "Delimitation", "summary": "He questioned the Delimitation Bill in the Lok Sabha and was reported as disappointed with the DMK over the issue.", "match": ["More Representatives, Less", "takes dig at DMK"]},
+  {"theme": "Voter roll revision (SIR)", "summary": "He criticised the electoral roll revision, alleging that it takes away voting rights.", "match": ["taking away voting rights", "SIR electoral roll row", "took away people's right to vote"]},
+  {"theme": "Parliament's functioning", "summary": "In July he criticised the Centre for denying debate on what he called burning issues.", "match": ["Parliament cannot be notice board"]}
+ ]
+}

@@ -1,0 +1,1624 @@
+{
+ "id": "shashi-tharoor",
+ "name": "Shashi Tharoor",
+ "role": "MP",
+ "seat": "Thiruvananthapuram",
+ "house": "Lok Sabha",
+ "party": "Indian National Congress",
+ "now": {
+  "source": "https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor",
+  "fetched": "2026-12-22",
+  "period": [
+   "24-06-2024",
+   "03-12-2026"
+  ],
+  "attendance": {
+   "value": 89.0,
+   "national": 85.0,
+   "state": 81.0
+  },
+  "debates": {
+   "value": 37.0,
+   "national": 21.7,
+   "state": 35.0
+  },
+  "questions": {
+   "value": 138.0,
+   "national": 120.0,
+   "state": 141.0
+  },
+  "bills": {
+   "value": 6.0,
+   "national": 0.4,
+   "state": 1.4
+  },
+  "sessions": [
+   {
+    "session": "Monsoon Session 2026",
+    "pct": 95.0
+   },
+   {
+    "session": "Budget Session 2026",
+    "pct": 71.0
+   },
+   {
+    "session": "Winter Session 2025",
+    "pct": 80.0
+   },
+   {
+    "session": "Monsoon Session 2025",
+    "pct": 95.0
+   },
+   {
+    "session": "First Session of 18th LS",
+    "pct": 71.0
+   },
+   {
+    "session": "Budget Session 2024 of 18th LS",
+    "pct": 100.0
+   },
+   {
+    "session": "Budget Session 2025",
+    "pct": 100.0
+   },
+   {
+    "session": "Winter Session 2024",
+    "pct": 95.0
+   }
+  ],
+  "debate_list": [
+   {
+    "date": "30.11.2026",
+    "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+    "type": "Government Bills",
+    "url": null
+   },
+   {
+    "date": "10.08.2026",
+    "title": "Regarding need to revise the funding pattern under Ayushman Vaya Vandana to support States with aging population",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/dms/fetch/63a5b7e4-3c41-4ad1-8cb6-710130dd7624?source=dsp2"
+   },
+   {
+    "date": "28.07.2026",
+    "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
+    "type": "Government Bills",
+    "url": "https://sansad.in/getFile/dms/fetch/2adc42f5-9ecf-4d49-a5a9-c8a5df76a696?source=dsp2"
+   },
+   {
+    "date": "22.07.2026",
+    "title": "Regarding need to ensure timely compensation to affected landowners and environmental clearance for the Outer Ring Road (NH 866) Project in Thiruvananthapuram, Kerala",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/dms/fetch/b424c933-de93-485a-9412-e70bdcf82d3e?source=dsp2"
+   },
+   {
+    "date": "17.04.2026",
+    "title": "The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.",
+    "type": "Government Bills",
+    "url": "https://sansad.in/getFile/dms/fetch/4b8a6503-ad13-4b09-b0b2-62cf622d4c8f?source=dsp2"
+   },
+   {
+    "date": "17.03.2026",
+    "title": "Regarding need to include Thiruvananthapuram, Kerala in the vision 2030 Infrastructure Upgrade Initiative",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/dms/fetch/5c418587-d7d0-4714-91cc-7d9a2b4d5d35?source=dsp2"
+   },
+   {
+    "date": "09.03.2026",
+    "title": "Regarding need for comprehensive measures to control production and distribution of Narcotic and psychotropic substances in Kerala and other parts of country",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/dms/fetch/6bc2112c-27fa-40ac-9839-aa2347aee09f?source=dsp2"
+   },
+   {
+    "date": "10.02.2026",
+    "title": "General discussion on the Union Budget for 2026-2027",
+    "type": "Budget (General)",
+    "url": "https://sansad.in/getFile/dms/fetch/085ebe1e-8882-4b36-94f1-d18d947f49cf?source=dsp2"
+   },
+   {
+    "date": "17.12.2025",
+    "title": "The Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Bill, 2025",
+    "type": "Government Bills",
+    "url": "https://sansad.in/getFile/dms/fetch/1f68ab57-0314-4ec5-b792-573663479fca?source=dsp2"
+   },
+   {
+    "date": "16.12.2025",
+    "title": "Opposed the introduction of The Viksit Bharat � Guarantee for Rozgar and Ajeevika Mission (Gramin): VB � G RAM G ( ?????? ???? - ?? ??? ??) Bill, 2025",
+    "type": "Government Bills",
+    "url": "https://sansad.in/getFile/dms/fetch/b30ac97d-ca27-47ee-9908-97282dbfe491?source=dsp2"
+   },
+   {
+    "date": "15.12.2025",
+    "title": "Regarding need to address the severe macro-economic and public health crisis arising out of acute air pollution in the country",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/dms/fetch/631f3605-ca6e-4bd4-ad51-c59c3d15093a?source=dsp2"
+   },
+   {
+    "date": "05.12.2025",
+    "title": "Urgent Call for Safety Audit and Accountability in the NH-66 Aroor�Thuravoor Corridor Construction in Kerala",
+    "type": "Special Mention",
+    "url": "https://sansad.in/getFile/dms/fetch/30b1e4fb-0116-44ea-938b-96dfe3ed54a6?source=dsp2"
+   },
+   {
+    "date": "05.12.2025",
+    "title": "Regarding need to provide Ex-Servicemen status to former Military Nursing Service (MNS) Officers",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/dms/fetch/30b1e4fb-0116-44ea-938b-96dfe3ed54a6?source=dsp2"
+   },
+   {
+    "date": "08.08.2025",
+    "title": "Regarding need for an Integrated Framework to address maritime issues including situations arising out of accidents of vessels carrying hazardous cargo",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/V/08.08.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "29.07.2025",
+    "title": "Regarding situation arising out of the decision to delink Brahmos Aerospace Thiruvananthapuram Limited (BATL) from Brahmos Aerospace Private Limited (BAPL)",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/V/29.07.2025 f.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "21.07.2025",
+    "title": "Regarding need to accord �Institution of National Importance� status to Indian Institute of Space Science and Technology (IIST), Thiruvananthapuram",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/V/21.07.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "02.04.2025",
+    "title": "Statutory Resolution on the proclamation of the President�s Rule in Manipur",
+    "type": "Others",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/02.04.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "01.04.2025",
+    "title": "Regarding hardships faced by fishermen community",
+    "type": "LS - Calling Attention (Rule-197)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/01.04.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "26.03.2025",
+    "title": "Regarding need for GST exemption on all products of Khadi & Village Industries",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/26.03.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "25.03.2025",
+    "title": "Request for Discussion on Judicial Accountability and Transparency Following Alleged Incident Involving Delhi High Court Judge",
+    "type": "Special Mention",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/25.03.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "25.03.2025",
+    "title": "Urgent Action Needed to Curb Illegal Fishing Practices in Kerala's Territorial Waters",
+    "type": "Special Mention",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/25.03.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "24.03.2025",
+    "title": "The Finance Bill, 2025",
+    "type": "Government Bills",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/24.03.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "12.03.2025",
+    "title": "Regarding need to address the problems being faced by ASHA Workers in Kerala and other parts of the country",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/Final 12.03.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "10.03.2025",
+    "title": "Request for Better Wages, Recognition, and Social Security for ASHA Workers",
+    "type": "Special Mention",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/10.03.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "13.02.2025",
+    "title": "Regarding need to restore allocation of funds under various scholarship schemes meant for students belonging to marginalized communities",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/13.02.2025 final.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "11.02.2025",
+    "title": "Request for Immediate Action on Vijayamohini Mills Crisis and Workers� Pending Wages",
+    "type": "Special Mention",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/11.02.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "11.02.2025",
+    "title": "Urgent Request to Stop Offshore Sand Mining to Protect Fishermen and Coastal Ecosystem",
+    "type": "Special Mention",
+    "url": "https://sansad.in/getFile/debatestextmk/18/IV/11.02.2025.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "13.12.2024",
+    "title": "Regarding need to reopen the National Film Development Corporation (NFDC) Centre in Thiruvananthapuram, Kerala",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/III/13.12.2024 Final.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "11.12.2024",
+    "title": "The Disaster Management (Amendment) Bill, 2024",
+    "type": "Government Bills",
+    "url": "https://sansad.in/getFile/debatestextmk/18/III/11122024.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "04.12.2024",
+    "title": "Request to govt take an action to promote work-life balance and enforce working hour restrictions",
+    "type": "Special Mention",
+    "url": "https://sansad.in/getFile/debatestextmk/18/III/04.12.2024.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "03.12.2024",
+    "title": "Regarding need to take stringent measures to control the production and distribution of banned narcotic substances in Kerala and other parts of country",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/III/3.12.2024.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "27.11.2024",
+    "title": "Regarding situation arising out of merger of Ananthpuri FM with Akashvani AM",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/III/27.11.2024.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "29.07.2024",
+    "title": "Request to govt an inquiry should be set up against the delhi govt. in the incident of 3 student deaths in old rajinder nagar",
+    "type": "Special Mention",
+    "url": "https://sansad.in/getFile/debatestextmk/18/II/29.07.2024.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "25.07.2024",
+    "title": "Request to minister to provide other kind of engines to our fisher people with genuine subsidy otherwise they should provide more kerosene",
+    "type": "Special Mention",
+    "url": "https://sansad.in/getFile/debatestextmk/18/II/25.07.2024.pdf?source=loksabhadocs"
+   },
+   {
+    "date": "24.07.2024",
+    "title": "(i) General Discussion on the Budget-2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.",
+    "type": "Budget (General)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/II/24.07.2024 (1).pdf?source=loksabhadocs"
+   },
+   {
+    "date": "24.07.2024",
+    "title": "Regarding plight of handloom sector in the country",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/II/24.07.2024 (1).pdf?source=loksabhadocs"
+   },
+   {
+    "date": "01.07.2024",
+    "title": "Regarding need to take steps to check coastal erosion in Kerala",
+    "type": "LS - Matters under (Rule-377)",
+    "url": "https://sansad.in/getFile/debatestextmk/18/I/01.07.2024.pdf?source=loksabhadocs"
+   }
+  ],
+  "question_list": [
+   {
+    "date": "13.08.2026",
+    "title": "Integration of Climate Risk in Urban Planning Frameworks",
+    "type": "Unstarred",
+    "ministry": "Housing and Urban Affairs",
+    "url": null
+   },
+   {
+    "date": "12.08.2026",
+    "title": "Pending Spectrum Assignment For Licenced Ngso Satellite Operators",
+    "type": "Unstarred",
+    "ministry": "Communications",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4036_woLUIc.pdf?source=lsapps"
+   },
+   {
+    "date": "11.08.2026",
+    "title": "Import of Rubber",
+    "type": "Unstarred",
+    "ministry": "Commerce and Industry",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3702_OcLd07.pdf?source=lsapps"
+   },
+   {
+    "date": "10.08.2026",
+    "title": "Faculty-to-Student Ratio in IITs",
+    "type": "Unstarred",
+    "ministry": "Education",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3611_yzRU8v.pdf?source=lsapps"
+   },
+   {
+    "date": "07.08.2026",
+    "title": "Review of the Prohibition of Child Marriage (Amendment) Bill, 2021",
+    "type": "Unstarred",
+    "ministry": "Women and Child Development",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3290_20BSSc.pdf?source=lsapps"
+   },
+   {
+    "date": "06.08.2026",
+    "title": "NITI Aayog Report on empowering City Governments",
+    "type": "Unstarred",
+    "ministry": "Housing and Urban Affairs",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3158_fWM8rU.pdf?source=lsapps"
+   },
+   {
+    "date": "05.08.2026",
+    "title": "SilverLine Project",
+    "type": "Unstarred",
+    "ministry": "Railways",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2966_aNXv4R.pdf?source=lsapps"
+   },
+   {
+    "date": "04.08.2026",
+    "title": "High-Powered Committee on LGBTQIA",
+    "type": "Unstarred",
+    "ministry": "Social Justice and Empowerment",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2622_T9ZoDF.pdf?source=lsapps"
+   },
+   {
+    "date": "03.08.2026",
+    "title": "Market Study on Digital Competition Bill",
+    "type": "Unstarred",
+    "ministry": "Corporate Affairs",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2377_t2pMc7.pdf?source=lsapps"
+   },
+   {
+    "date": "31.07.2026",
+    "title": "De-empanelment of PM-JAY Hospital in Kerala",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2148_LmQKIA.pdf?source=lsapps"
+   },
+   {
+    "date": "30.07.2026",
+    "title": "Implementation of PM-JANMAN in Kerala",
+    "type": "Unstarred",
+    "ministry": "Tribal Affairs",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1955_oKVoYD.pdf?source=lsapps"
+   },
+   {
+    "date": "29.07.2026",
+    "title": "Evidence-based Urban Planning",
+    "type": "Unstarred",
+    "ministry": "Statistics and Programme Implementation",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1778_OnWjlk.pdf?source=lsapps"
+   },
+   {
+    "date": "28.07.2026",
+    "title": "Outstanding Liabilities under MGNREGS",
+    "type": "Unstarred",
+    "ministry": "Rural Development",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1429_tdGWvf.pdf?source=lsapps"
+   },
+   {
+    "date": "27.07.2026",
+    "title": "Grievance Redressal through the Bima Bharosa Portal",
+    "type": "Unstarred",
+    "ministry": "Finance",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1203_Z7OCVp.pdf?source=lsapps"
+   },
+   {
+    "date": "24.07.2026",
+    "title": "Prevalence of Japanese Encephalitis",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1019_ebxFQm.pdf?source=lsapps"
+   },
+   {
+    "date": "23.07.2026",
+    "title": "Access to Formal Credit for MSMEs",
+    "type": "Unstarred",
+    "ministry": "Micro, Small and Medium Enterprises",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU787_4lnqxA.pdf?source=lsapps"
+   },
+   {
+    "date": "22.07.2026",
+    "title": "Projects approved under DLI Scheme",
+    "type": "Unstarred",
+    "ministry": "Electronics and Information Technology",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU479_aSu6Tz.pdf?source=lsapps"
+   },
+   {
+    "date": "21.07.2026",
+    "title": "Fertilizer Shortage in Kerala",
+    "type": "Unstarred",
+    "ministry": "Agriculture and Farmers Welfare",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU292_VxuaE5.pdf?source=lsapps"
+   },
+   {
+    "date": "20.07.2026",
+    "title": "Inadequate Availability of UGC Research Fellowships",
+    "type": "Unstarred",
+    "ministry": "Education",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU88_PwlUbb.pdf?source=lsapps"
+   },
+   {
+    "date": "02.04.2026",
+    "title": "Norms for Setting up of New Airports",
+    "type": "Unstarred",
+    "ministry": "Civil Aviation",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU6358_bVuzQK.pdf?source=pqals"
+   },
+   {
+    "date": "30.03.2026",
+    "title": "Migration of Students to Tier-1 Cities for Higher Education",
+    "type": "Unstarred",
+    "ministry": "Education",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU5878_NaZDWi.pdf?source=pqals"
+   },
+   {
+    "date": "25.03.2026",
+    "title": "Manufacturing of Graphics Processing Units",
+    "type": "Unstarred",
+    "ministry": "Electronics and Information Technology",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU5369_8dW7hB.pdf?source=pqals"
+   },
+   {
+    "date": "24.03.2026",
+    "title": "Cybercrime Proceeds linked to Money Laundering Networks",
+    "type": "Unstarred",
+    "ministry": "Home Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU5184_xQaIto.pdf?source=pqals"
+   },
+   {
+    "date": "23.03.2026",
+    "title": "Impact of Social Media Usage on Students",
+    "type": "Unstarred",
+    "ministry": "Education",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4877_TIez3w.pdf?source=pqals"
+   },
+   {
+    "date": "20.03.2026",
+    "title": "West Coast Canal Development Project",
+    "type": "Unstarred",
+    "ministry": "Ports, Shipping and Waterways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4606_XyPpx0.pdf?source=pqals"
+   },
+   {
+    "date": "19.03.2026",
+    "title": "Implementation of PMFME Scheme",
+    "type": "Unstarred",
+    "ministry": "Food Processing Industries",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4511_dW1hhL.pdf?source=pqals"
+   },
+   {
+    "date": "18.03.2026",
+    "title": "Delay in Key Appointments to the National Commission for Minorities",
+    "type": "Unstarred",
+    "ministry": "Minority Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4153_5Ou2tO.pdf?source=pqals"
+   },
+   {
+    "date": "17.03.2026",
+    "title": "Implementation of PACS Computerisation Project",
+    "type": "Unstarred",
+    "ministry": "Cooperation",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4066_MqKV1T.pdf?source=pqals"
+   },
+   {
+    "date": "16.03.2026",
+    "title": "Penalties under Environmental Protection Fund Rules, 2026",
+    "type": "Unstarred",
+    "ministry": "Environment, Forest and Climate Change",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU3731_ahwi4u.pdf?source=pqals"
+   },
+   {
+    "date": "13.03.2026",
+    "title": "Unsafe Drinking Water",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU3605_31EvUG.pdf?source=pqals"
+   },
+   {
+    "date": "12.03.2026",
+    "title": "Delay in Payment to MSMEs",
+    "type": "Unstarred",
+    "ministry": "Micro, Small and Medium Enterprises",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU3245_fJ4sh4.pdf?source=pqals"
+   },
+   {
+    "date": "10.03.2026",
+    "title": "Funds for Persons with Disabilities",
+    "type": "Unstarred",
+    "ministry": "Social Justice and Empowerment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU2905_l4S4dR.pdf?source=pqals"
+   },
+   {
+    "date": "13.02.2026",
+    "title": "Fertilizer Subsidy Regime",
+    "type": "Unstarred",
+    "ministry": "Chemicals and Fertilizers",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU2433_WYdlTB.pdf?source=pqals"
+   },
+   {
+    "date": "12.02.2026",
+    "title": "Redressal of Urgent Passenger Grievances",
+    "type": "Starred",
+    "ministry": "Civil Aviation",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AS198_UGRDZt.pdf?source=pqals"
+   },
+   {
+    "date": "11.02.2026",
+    "title": "Borrowing Limits, Fiscal Space and Planning Support to Kerala",
+    "type": "Unstarred",
+    "ministry": "Planning",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU1890_juixvz.pdf?source=pqals"
+   },
+   {
+    "date": "10.02.2026",
+    "title": "Dairy Farming",
+    "type": "Unstarred",
+    "ministry": "Fisheries, Animal Husbandry and Dairying",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU1748_E5clNw.pdf?source=pqals"
+   },
+   {
+    "date": "09.02.2026",
+    "title": "Social Security Benefits to Gig Workers",
+    "type": "Unstarred",
+    "ministry": "Labour and Employment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU1429_RGwIH8.pdf?source=pqals"
+   },
+   {
+    "date": "06.02.2026",
+    "title": "Global Standardisation of AYUSH Systems",
+    "type": "Unstarred",
+    "ministry": "AYUSH",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU1315_bFnA3L.pdf?source=pqals"
+   },
+   {
+    "date": "05.02.2026",
+    "title": "Community Forest Resource Management Committees",
+    "type": "Unstarred",
+    "ministry": "Tribal Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU1058_CyhQRY.pdf?source=pqals"
+   },
+   {
+    "date": "03.02.2026",
+    "title": "Integrated Paddy-Fish Farming in Pokkali Fields",
+    "type": "Unstarred",
+    "ministry": "Fisheries, Animal Husbandry and Dairying",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU586_mhBkXT.pdf?source=pqals"
+   },
+   {
+    "date": "02.02.2026",
+    "title": "Migrant Labour in Marine Fisheries Sector of Kerala",
+    "type": "Unstarred",
+    "ministry": "Labour and Employment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU274_IhznVI.pdf?source=pqals"
+   },
+   {
+    "date": "02.02.2026",
+    "title": "Gyan Bharatam Mission",
+    "type": "Unstarred",
+    "ministry": "Culture",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU455_tCisT5.pdf?source=pqals"
+   },
+   {
+    "date": "29.01.2026",
+    "title": "Drinking Water Issues in Kerala",
+    "type": "Unstarred",
+    "ministry": "Jal Shakti",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU48_PcR0i8.pdf?source=pqals"
+   },
+   {
+    "date": "19.12.2025",
+    "title": "Protection for Indian Migrant Workers Abroad",
+    "type": "Unstarred",
+    "ministry": "External Affairs",
+    "url": null
+   },
+   {
+    "date": "19.12.2025",
+    "title": "Protein Deficiency in Rural India",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": null
+   },
+   {
+    "date": "18.12.2025",
+    "title": "Implementation of the LIFE Mission in Kerala",
+    "type": "Unstarred",
+    "ministry": "Housing and Urban Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU3135_eWVFYL.pdf?source=pqals"
+   },
+   {
+    "date": "16.12.2025",
+    "title": "Generative AI and Copyright Act",
+    "type": "Unstarred",
+    "ministry": "Commerce and Industry",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU2699_Q5lh0b.pdf?source=pqals"
+   },
+   {
+    "date": "15.12.2025",
+    "title": "Investor Education and Protection Fund",
+    "type": "Unstarred",
+    "ministry": "Corporate Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU2320_R1RQpF.pdf?source=pqals"
+   },
+   {
+    "date": "12.12.2025",
+    "title": "Social Security for ASHA Workers in Kerala",
+    "type": "Unstarred",
+    "ministry": "Women and Child Development",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU2227_Wd8ELU.pdf?source=pqals"
+   },
+   {
+    "date": "11.12.2025",
+    "title": "Relocation of Forest Dwellers from Tiger Reserves",
+    "type": "Unstarred",
+    "ministry": "Housing and Urban Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU2012_FWSXkU.pdf?source=pqals"
+   },
+   {
+    "date": "10.12.2025",
+    "title": "Offshore Deep-sea Mining in Kerala",
+    "type": "Unstarred",
+    "ministry": "Earth Sciences",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU1707_6tiZG7.pdf?source=pqals"
+   },
+   {
+    "date": "09.12.2025",
+    "title": "Monitoring of MGNREGS in Kerala",
+    "type": "Unstarred",
+    "ministry": "Rural Development",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU1419_FRpIuy.pdf?source=pqals"
+   },
+   {
+    "date": "08.12.2025",
+    "title": "Allocation of Funds under MISHTI Scheme",
+    "type": "Starred",
+    "ministry": "Environment, Forest and Climate Change",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AS119_F0Gid2.pdf?source=pqals"
+   },
+   {
+    "date": "05.12.2025",
+    "title": "Regulatory Actions on Contaminated Medicines",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU1094_lBx885.pdf?source=pqals"
+   },
+   {
+    "date": "04.12.2025",
+    "title": "Implementation of PMAY-U in Kerala",
+    "type": "Unstarred",
+    "ministry": "Housing and Urban Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU787_k6LPLo.pdf?source=pqals"
+   },
+   {
+    "date": "03.12.2025",
+    "title": "Amendments to the Civil Liability for Nuclear Damage Act, 2010 and the Atomic Energy Act, 1962",
+    "type": "Starred",
+    "ministry": "Prime Minister",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AS52_fl0Ka9.pdf?source=pqals"
+   },
+   {
+    "date": "02.12.2025",
+    "title": "Performance of PMFBY in Kerala",
+    "type": "Unstarred",
+    "ministry": "Agriculture and Farmers Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU339_3hmQXK.pdf?source=pqals"
+   },
+   {
+    "date": "01.12.2025",
+    "title": "CCI Green Channel filings",
+    "type": "Unstarred",
+    "ministry": "Corporate Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU223_o4WbZy.pdf?source=pqals"
+   },
+   {
+    "date": "21.08.2025",
+    "title": "Pvtgs In Emrss",
+    "type": "Unstarred",
+    "ministry": "Tribal Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU4701_d6ijVN.pdf?source=pqals"
+   },
+   {
+    "date": "19.08.2025",
+    "title": "SVAMITVA Scheme",
+    "type": "Unstarred",
+    "ministry": "Panchayati Raj",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU4220_9BqCaH.pdf?source=pqals"
+   },
+   {
+    "date": "18.08.2025",
+    "title": "Welfare of Construction Workers",
+    "type": "Unstarred",
+    "ministry": "Labour and Employment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU4020_vquQ2V.pdf?source=pqals"
+   },
+   {
+    "date": "11.08.2025",
+    "title": "Registration on e-Shram Portal",
+    "type": "Unstarred",
+    "ministry": "Labour and Employment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU3597_GHA5fR.pdf?source=pqals"
+   },
+   {
+    "date": "08.08.2025",
+    "title": "National Programme for Encephalitis Control",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU3257_SLqGUW.pdf?source=pqals"
+   },
+   {
+    "date": "07.08.2025",
+    "title": "Contribution of CCUS in Carbon Reduction",
+    "type": "Unstarred",
+    "ministry": "Power",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU2994_iUjFOw.pdf?source=pqals"
+   },
+   {
+    "date": "05.08.2025",
+    "title": "Pradhan Mantri Gram Sadak Yojana-III",
+    "type": "Unstarred",
+    "ministry": "Rural Development",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU2708_1PpQc3.pdf?source=pqals"
+   },
+   {
+    "date": "01.08.2025",
+    "title": "Threats from Abandoned Ships",
+    "type": "Unstarred",
+    "ministry": "Ports, Shipping and Waterways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU2083_qdkobg.pdf?source=pqals"
+   },
+   {
+    "date": "31.07.2025",
+    "title": "Domestic Crude Oil Production",
+    "type": "Unstarred",
+    "ministry": "Petroleum and Natural Gas",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU1856_VOvFop.pdf?source=pqals"
+   },
+   {
+    "date": "30.07.2025",
+    "title": "Digital and Broadband Connectivity",
+    "type": "Unstarred",
+    "ministry": "Communication",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU1702_loNACb.pdf?source=pqals"
+   },
+   {
+    "date": "28.07.2025",
+    "title": "Notification on Ecologically Sensitive Areas",
+    "type": "Unstarred",
+    "ministry": "Environment, Forest and Climate Change",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU1197_sB2Lnb.pdf?source=pqals"
+   },
+   {
+    "date": "25.07.2025",
+    "title": "Benefits to AWWs and AWHs",
+    "type": "Unstarred",
+    "ministry": "Women and Child Development",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU1054_71qFFu.pdf?source=pqals"
+   },
+   {
+    "date": "24.07.2025",
+    "title": "Installed Power Disparities",
+    "type": "Unstarred",
+    "ministry": "Power",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU800_HKLEG1.pdf?source=pqals"
+   },
+   {
+    "date": "23.07.2025",
+    "title": "Enhancement of Critical AI Infrastructure",
+    "type": "Unstarred",
+    "ministry": "Electronics and Information Technology",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU531_x1Pyp0.pdf?source=pqals"
+   },
+   {
+    "date": "22.07.2025",
+    "title": "Garima Grehs for Transgender Persons",
+    "type": "Unstarred",
+    "ministry": "Social Justice and Empowerment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU317_FrB1Mi.pdf?source=pqals"
+   },
+   {
+    "date": "21.07.2025",
+    "title": "Current Status of the Draft Digital Competition Bill",
+    "type": "Unstarred",
+    "ministry": "Corporate Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/185/AU91_YsV2C2.pdf?source=pqals"
+   },
+   {
+    "date": "04.04.2025",
+    "title": "Nationwide Data on Menstrual Health related Issues",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU5522_UnNwjT.pdf?source=pqals"
+   },
+   {
+    "date": "04.04.2025",
+    "title": "Children in Conflict with Law",
+    "type": "Unstarred",
+    "ministry": "Women and Child Development",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU5750_phOs4g.pdf?source=pqals"
+   },
+   {
+    "date": "01.04.2025",
+    "title": "Ineligible Beneficiaries under PM-KISAN",
+    "type": "Unstarred",
+    "ministry": "Agriculture and Farmers Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU4935_mI06tQ.pdf?source=pqals"
+   },
+   {
+    "date": "28.03.2025",
+    "title": "Protection of Non-ECR Passport Holders",
+    "type": "Unstarred",
+    "ministry": "External Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU4722_OGy0S3.pdf?source=pqals"
+   },
+   {
+    "date": "27.03.2025",
+    "title": "Top Five Polluted Rivers in Kerala",
+    "type": "Unstarred",
+    "ministry": "Jal Shakti",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU4445_70hW0g.pdf?source=pqals"
+   },
+   {
+    "date": "26.03.2025",
+    "title": "MEMU Trains from Thiruvananthapuram",
+    "type": "Unstarred",
+    "ministry": "Railways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU4246_6t8xp3.pdf?source=pqals"
+   },
+   {
+    "date": "25.03.2025",
+    "title": "Beneficiaries of PM-KISAN in Kerala 35",
+    "type": "Unstarred",
+    "ministry": "Agriculture and Farmers Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU4011_3bpjHN.pdf?source=pqals"
+   },
+   {
+    "date": "24.03.2025",
+    "title": "Location of New ESIC Hospitals",
+    "type": "Unstarred",
+    "ministry": "Labour and Employment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU3827_fdiqCv.pdf?source=pqals"
+   },
+   {
+    "date": "20.03.2025",
+    "title": "Power Capacity Expansion",
+    "type": "Unstarred",
+    "ministry": "Power",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU3255_i7dImh.pdf?source=pqals"
+   },
+   {
+    "date": "18.03.2025",
+    "title": "Central Marine Fisheries Research Institute",
+    "type": "Unstarred",
+    "ministry": "Fisheries, Animal Husbandry and Dairying",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU2841_o9SG3U.pdf?source=pqals"
+   },
+   {
+    "date": "17.03.2025",
+    "title": "Integrate Technology with Education",
+    "type": "Unstarred",
+    "ministry": "Education",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU2590_0uDGND.pdf?source=pqals"
+   },
+   {
+    "date": "13.03.2025",
+    "title": "Security Threat Messages to Airlines",
+    "type": "Unstarred",
+    "ministry": "Civil Aviation",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU2345_NRoUmX.pdf?source=pqals"
+   },
+   {
+    "date": "12.03.2025",
+    "title": "Overcrowding Trains in Kerala",
+    "type": "Unstarred",
+    "ministry": "Railways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU2235_aPGBKP.pdf?source=pqals"
+   },
+   {
+    "date": "11.03.2025",
+    "title": "Offshore Mining",
+    "type": "Unstarred",
+    "ministry": "Fisheries, Animal Husbandry and Dairying",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU1912_s7fMVf.pdf?source=pqals"
+   },
+   {
+    "date": "10.03.2025",
+    "title": "Peacock Poaching and Killing",
+    "type": "Unstarred",
+    "ministry": "Environment, Forest and Climate Change",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU1643_s0oOto.pdf?source=pqals"
+   },
+   {
+    "date": "13.02.2025",
+    "title": "Share of Natural Gas in Primary Energy Basket",
+    "type": "Unstarred",
+    "ministry": "Petroleum and Natural Gas",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU1503_gOHASr.pdf?source=pqals"
+   },
+   {
+    "date": "11.02.2025",
+    "title": "Financial Assistance to Cardamom Farmers",
+    "type": "Unstarred",
+    "ministry": "Commerce and Industry",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU1239_haKkAz.pdf?source=pqals"
+   },
+   {
+    "date": "10.02.2025",
+    "title": "ELI Schemes",
+    "type": "Unstarred",
+    "ministry": "Labour and Employment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU1019_Gs9aaz.pdf?source=pqals"
+   },
+   {
+    "date": "07.02.2025",
+    "title": "Complaints from Migrant Labourers in GCC Countries",
+    "type": "Unstarred",
+    "ministry": "External Affairs",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU844_ZNuTFU.pdf?source=pqals"
+   },
+   {
+    "date": "06.02.2025",
+    "title": "Power Demand of Kerala",
+    "type": "Unstarred",
+    "ministry": "Power",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU582_T97dlZ.pdf?source=pqals"
+   },
+   {
+    "date": "04.02.2025",
+    "title": "Balaramapuram Handloom",
+    "type": "Unstarred",
+    "ministry": "Textiles",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU265_LNEl40.pdf?source=pqals"
+   },
+   {
+    "date": "04.02.2025",
+    "title": "Decline in Fish Catch on Kerala's Coast",
+    "type": "Unstarred",
+    "ministry": "Fisheries, Animal Husbandry and Dairying",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU441_zLBD9W.pdf?source=pqals"
+   },
+   {
+    "date": "03.02.2025",
+    "title": "Devolution of Taxes to States",
+    "type": "Unstarred",
+    "ministry": "Finance",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU49_1u8LaD.pdf?source=pqals"
+   },
+   {
+    "date": "03.02.2025",
+    "title": "National Adaptation Fund for Climate Change (NAFCC)",
+    "type": "Unstarred",
+    "ministry": "Environment, Forest and Climate Change",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU181_tfAGnj.pdf?source=pqals"
+   },
+   {
+    "date": "20.12.2024",
+    "title": "Children of Prisoners",
+    "type": "Unstarred",
+    "ministry": "Women and Child Development",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU4264_iuNtpB.pdf?source=pqals"
+   },
+   {
+    "date": "18.12.2024",
+    "title": "Net-Zero Emissions",
+    "type": "Unstarred",
+    "ministry": "Prime Minister",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU3683_nweNT0.pdf?source=pqals"
+   },
+   {
+    "date": "17.12.2024",
+    "title": "Rubber Farming Crisis",
+    "type": "Unstarred",
+    "ministry": "Commerce and Industry",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU3520_0SixzL.pdf?source=pqals"
+   },
+   {
+    "date": "16.12.2024",
+    "title": "Study on the Sources of Loans in Rural Areas",
+    "type": "Unstarred",
+    "ministry": "Finance",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU3316_lcs1Fe.pdf?source=pqals"
+   },
+   {
+    "date": "13.12.2024",
+    "title": "Medical Device Industry",
+    "type": "Unstarred",
+    "ministry": "Chemicals and Fertilizers",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU3014_phs3xa.pdf?source=pqals"
+   },
+   {
+    "date": "13.12.2024",
+    "title": "Funds Crisis under NHM in Kerala",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU3076_lflUYz.pdf?source=pqals"
+   },
+   {
+    "date": "12.12.2024",
+    "title": "Usage of Seaplanes to Boost Connectivity",
+    "type": "Unstarred",
+    "ministry": "Civil Aviation",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU2785_k7XM8R.pdf?source=pqals"
+   },
+   {
+    "date": "11.12.2024",
+    "title": "Construction Work halted at Nemom Terminal",
+    "type": "Unstarred",
+    "ministry": "Railways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU2676_h6bCYq.pdf?source=pqals"
+   },
+   {
+    "date": "10.12.2024",
+    "title": "Status of PMGSY-III 4",
+    "type": "Unstarred",
+    "ministry": "Rural Development",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU2306_ptE5oc.pdf?source=pqals"
+   },
+   {
+    "date": "09.12.2024",
+    "title": "Women Account Holders under PMMY",
+    "type": "Starred",
+    "ministry": "Finance",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AS198_QQ60FG.pdf?source=pqals"
+   },
+   {
+    "date": "06.12.2024",
+    "title": "Impact of Hidden Hunger",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU1918_iBssqh.pdf?source=pqals"
+   },
+   {
+    "date": "05.12.2024",
+    "title": "LPG Cylinders under Pradhan Mantri Ujjwala Yojana",
+    "type": "Unstarred",
+    "ministry": "Petroleum and Natural Gas",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU1618_SJQMN1.pdf?source=pqals"
+   },
+   {
+    "date": "04.12.2024",
+    "title": "Irregular Weather Patterns in Kerala",
+    "type": "Unstarred",
+    "ministry": "Earth Sciences",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU1384_ehJHcm.pdf?source=pqals"
+   },
+   {
+    "date": "02.12.2024",
+    "title": "Number of Suicides among Students in Various Coaching Institutions",
+    "type": "Unstarred",
+    "ministry": "Education",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU1007_M7oAmG.pdf?source=pqals"
+   },
+   {
+    "date": "29.11.2024",
+    "title": "Treatment of Sickle Cell Disease",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU789_rmzE83.pdf?source=pqals"
+   },
+   {
+    "date": "28.11.2024",
+    "title": "Digi Yatra Policy",
+    "type": "Starred",
+    "ministry": "Civil Aviation",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AS44_OITDDG.pdf?source=pqals"
+   },
+   {
+    "date": "28.11.2024",
+    "title": "Replacement/Upgradation of the Radio Altimeters in Aircrafts",
+    "type": "Unstarred",
+    "ministry": "Civil Aviation",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU676_H8xmT4.pdf?source=pqals"
+   },
+   {
+    "date": "27.11.2024",
+    "title": "Construction of Identified Railway Lines",
+    "type": "Unstarred",
+    "ministry": "Railways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU259_blBg5l.pdf?source=pqals"
+   },
+   {
+    "date": "09.08.2024",
+    "title": "Cases of Mental Health Issues in Youth",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2996_lP030e.pdf?source=pqals"
+   },
+   {
+    "date": "09.08.2024",
+    "title": "One Nation One Fertilizer Scheme",
+    "type": "Unstarred",
+    "ministry": "Chemicals and Fertilizers",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU3162_f5Nrmq.pdf?source=pqals"
+   },
+   {
+    "date": "07.08.2024",
+    "title": "Modernisation of Bharat Net Project",
+    "type": "Unstarred",
+    "ministry": "Communications",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2535_cuUwTn.pdf?source=pqals"
+   },
+   {
+    "date": "06.08.2024",
+    "title": "Manual Scavenging",
+    "type": "Unstarred",
+    "ministry": "Social Justice and Empowerment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2359_CHtf0v.pdf?source=pqals"
+   },
+   {
+    "date": "05.08.2024",
+    "title": "National Urban Youth Employment Programme",
+    "type": "Unstarred",
+    "ministry": "Labour and Employment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2101_ey78O9.pdf?source=pqals"
+   },
+   {
+    "date": "05.08.2024",
+    "title": "Disbursement of Funds under Samagra Shiksha Abhiyan/PM SHRI",
+    "type": "Unstarred",
+    "ministry": "Education",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2142_sUmQIF.pdf?source=pqals"
+   },
+   {
+    "date": "02.08.2024",
+    "title": "Overcharged by Private Hospitals",
+    "type": "Unstarred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU1943_ZzIaJ5.pdf?source=pqals"
+   },
+   {
+    "date": "01.08.2024",
+    "title": "Concerns of Fishing Community over Greenfield Highway NH-744",
+    "type": "Starred",
+    "ministry": "Road Transport and Highways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AS150_i2oPmv.pdf?source=pqals"
+   },
+   {
+    "date": "31.07.2024",
+    "title": "Kerala Foodgrains Allocation Crisis",
+    "type": "Unstarred",
+    "ministry": "Consumer Affairs, Food and Public Distribution",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU1602_Plziry.pdf?source=pqals"
+   },
+   {
+    "date": "31.07.2024",
+    "title": "Internet Shutdowns",
+    "type": "Unstarred",
+    "ministry": "Communications",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU1403_T5DV19.pdf?source=pqals"
+   },
+   {
+    "date": "30.07.2024",
+    "title": "Environment-Friendly Crops",
+    "type": "Unstarred",
+    "ministry": "Agriculture and Farmers Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU1255_dOfPa2.pdf?source=pqals"
+   },
+   {
+    "date": "29.07.2024",
+    "title": "Students Migration to Foreign Countries",
+    "type": "Starred",
+    "ministry": "Education",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AS84_c9pA01.pdf?source=pqals"
+   },
+   {
+    "date": "29.07.2024",
+    "title": "Health Insurance",
+    "type": "Unstarred",
+    "ministry": "Labour and Employment",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU1111_uBaK6e.pdf?source=pqals"
+   },
+   {
+    "date": "26.07.2024",
+    "title": "Violence against Medical Professionals",
+    "type": "Starred",
+    "ministry": "Health and Family Welfare",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AS69_2rj7zD.pdf?source=pqals"
+   },
+   {
+    "date": "26.07.2024",
+    "title": "One Nation One Fertilizer Scheme",
+    "type": "Unstarred",
+    "ministry": "Chemicals and Fertilizers",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU850_ZsdgMQ.pdf?source=pqals"
+   },
+   {
+    "date": "25.07.2024",
+    "title": "Funds to JJM in Kerala",
+    "type": "Unstarred",
+    "ministry": "Jal Shakti",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU527_mn9YY2.pdf?source=pqals"
+   },
+   {
+    "date": "25.07.2024",
+    "title": "Geospatial Technologies",
+    "type": "Unstarred",
+    "ministry": "Road Transport and Highways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU663_MSGLrK.pdf?source=pqals"
+   },
+   {
+    "date": "24.07.2024",
+    "title": "Operations of Vande Bharat Trains in Kerala",
+    "type": "Unstarred",
+    "ministry": "Railways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU308_gOJura.pdf?source=pqals"
+   },
+   {
+    "date": "24.07.2024",
+    "title": "Widespread Encroachment of Railways Land",
+    "type": "Unstarred",
+    "ministry": "Railways",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU414_7GcDHb.pdf?source=pqals"
+   },
+   {
+    "date": "24.07.2024",
+    "title": "Internet Shutdown in the world in 2023",
+    "type": "Unstarred",
+    "ministry": "Communications",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU408_pNuirq.pdf?source=pqals"
+   },
+   {
+    "date": "22.07.2024",
+    "title": "Reduction of Green Cover in the Cauvery Basin",
+    "type": "Unstarred",
+    "ministry": "Environment, Forest and Climate Change",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU57_SpP5EX.pdf?source=pqals"
+   },
+   {
+    "date": "22.07.2024",
+    "title": "Caravan Tourism in Kerala",
+    "type": "Unstarred",
+    "ministry": "Tourism",
+    "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU167_wSgDBC.pdf?source=pqals"
+   }
+  ],
+  "bill_list": [
+   {
+    "date": "05.12.2025",
+    "title": "The States and Union Territories Reorganization Commission Bill, 2024",
+    "status": "Pending"
+   },
+   {
+    "date": "05.12.2025",
+    "title": "The Bharatiya Nyaya Sanhita (Amendment) Bill, 2024 (Amendment of section 63)",
+    "status": "Pending"
+   },
+   {
+    "date": "05.12.2025",
+    "title": "The Occupational Safety, Health and Working Conditions Code (Amendment) Bill, 2025 (Amendment of section 2, etc.)",
+    "status": "Pending"
+   },
+   {
+    "date": "26.07.2024",
+    "title": "The High Court of Kerala (Establishment of a Permanent Bench at Thiruvananthapuram) Bill, 2024",
+    "status": "Pending"
+   },
+   {
+    "date": "26.07.2024",
+    "title": "The Transgender Persons (Protection of Rights) Amendment Bill, 2024 (Insertion of new sections 8A and 13A)",
+    "status": "Pending"
+   },
+   {
+    "date": "26.07.2024",
+    "title": "The Constitution (Amendment) Bill, 2024 (Amendment of article 81)",
+    "status": "Pending"
+   }
+  ],
+  "no_data": false
+ },
+ "affidavit": {
+  "source": "https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313",
+  "fetched": "2026-12-22",
+  "cases": 12,
+  "assets": "56,06,56,126",
+  "liabilities": "Nil",
+  "education": "Doctorate",
+  "charges_brief": "Brief Details of IPC / BNS 9 charges related to Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony (IPC Section-153A) 9 charges related to Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs (IPC Section-295A) 8 charges related to Conspiracy to commit offences punishable by section 121 (IPC Section-121A) 1 charges related to Punishment for criminal intimidation (IPC Section-506) 1 charges related to Sedition (IPC Section-124A) 1 charges related to Imputations, assertions prejudicial to national-integration (IPC Section-153B) 1 charges related to Statements creating or promoting enmity, hatred or ill-will between classes (IPC Section-505(2)) 1 charges related to Voluntarily causing hurt by dangerous weapons or means (IPC Section-324) 2 charges related to Punishment for Defamation (IPC Section-500) 1 charges related to Assault or criminal force to deter public servant from discharge of his duty (IPC Section-353) 1 charges related to Danger or obstruction in public way or line of navigation (IPC Section-283) 1 charges related to Every member of unlawful assembly guilty of offence committed in prosecution of common object (IPC Section-149) 1 charges related to Punishment for Rioting (IPC Section-147) 1 charges related to Punishment for Being member of an unlawful assembly (IPC Section-143) 1 charges related to Uttering, words, etc., with deliberate intent to wound the religious feelings of any person (IPC Section-298) 1 charges related to Punishment of criminal conspiracy (IPC Section-120B) 1 charges related to Intentional insult with intent to provoke breach of the peace (IPC Section-504) 1 charges related to Acts done by several persons in furtherance of common intention (IPC Section-34) ",
+  "pending_text": "Cases where Pending Serial No. FIR No. Case No. Court IPC Sections Applicable Other Details / Other Acts / Sections Applicable Charges Framed Date on which charges were framed Appeal Filed Details and present status of appeal 1 76/2021, Noida Police Station, Sector 20, Dist. Commissionarate, Goutham Budh Nagar UP 121A, 153A, 295A No Yes 2 82/2021, Mautai Police Station, Dist. Betul, Madhya Pradesh 121A, 153A, 295A No Yes 3 67/2021, Sarni Police Station, Dist. Betul, Madhya Pradesh 121A, 153A, 295A No Yes 4 45/2021, Misrod Police Station, Dist. Bhopal, Madhya Pradesh 121A, 153A, 295A No Yes 5 13/2021, Shivpur Police Station, Dist. Hoshangabad, Madhya Pradesh 121A, 153A, 295A No Yes 6 22/2021, IP Estate Police Station, Dist. Central New Delhi 121A, 153A, 295A No Yes 7 9/2021, Cyber Crime Police Station, Dist. Gurugram, Haryana 121A, 153A, 295A No Yes 8 24/2021, Parappana Agrahara Police Station, Dist. Bengaluru South, Karnataka 153A, 506, 34, 504, 120B, 124A, 153B, 295A, 298, 505(2) No Yes 9 1650/2023, Museum Police Station, Thiruvanthapuran, Kerala 143, 147, 149, 283, 324, 353 Section 39, 121 of KP Act, Section 5 of Kerala Prevention of Damage to Private Property and Payment of Compensation Act 2019 No No 10 CC 1416/2019 Addl. Chief Judicial Magistrate Court, Thiruvananthapuram, Kerala 500 No No 11 Complaint Case No. 471/2018 ACMM Court Kolkata 1971 121A, 153A, 295A, Section- 2 of Prevention of Insult to National Honour Act No No 12 Complaint Case No. 23/2019 Rose Avenue Court, Delhi 500 Yes No ",
+  "convicted_text": "Cases where Convicted Serial No. Case No. Court IPC Sections Applicable Other Details / Other Acts / Sections Applicable Punishment Imposed Date on which convicted Appeal Filed Details and present status of appeal --------- No Cases -------- "
+ },
+ "news": [
+  {
+   "date": "2026-12-12",
+   "title": "IFFK opens, time to celebrate cinema and its audience",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1I1c0tZZGZLZE1fT0pxczdDMTNXdE4xY1N4TnpoTk05QUhZUEpoMTRaZ1Yxam9PZDllSTVRZGlrUVFJdjBIVk4zdVRFeUZjQnNseWVNU29ySlRIczNmc2FNT01xbEVlNkxJbUp3cDcta2s1T1p4MFljeVN3NFo2SEhSSlhNYmJUOWhPVkNpS1RjeVBFS284ekJSY2JQeUFnQVRCUjkwazZyYnM4VHdKdtIBvgFBVV95cUxPcG85cmVWR1ZjN1B0RU5pX0xUcDlsREs1S0ViVGZlRnpkWXNXazBIeGN2Nk5Qc3MwODNwZWZZMGMzaE5JVWU0emRUTGlSaUYybE85NERHMktRM3BDZnVlU1ItVko1VElCb29qZzBYNERPN1hXdFMwOTVFc1hGN2QxUG1rcW9YNEllVmZyTEdLM2ZwX3psekU1YVFWSVlHSDlIUVlJUHBLUVhOSmFsNmlTU3NZN01tM3hCdWExVi1R?oc=5"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Shashi Tharoor Welcomes India-Canada Trade Push, Says ‘Relationship Can Only Go Upwards Now’",
+   "outlet": "Ommcom News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZzB3TGlRNm9Jb0R1MDhHTWlOQUxmQkJHQWYwdkhUUGg0eXJ3XzZlYmtZeHZLYkcwekZCZElCY0YwdlJWeG12U1FLaXhoamlIdXlHWlB6bzZ3dzQ1MjM2YVBqNVN2enloQlZTWE50S3J4azd0NXVkNEJJaDRqUnBtbHFmYzNrVUk4MEpuUUwzeTFSVUZLY3NNVUU5TUVOVUh2WEZjbXU5ZnNzb3o5Znd6Nm1nc3B2ZDctLTcwbWZKS0l2QQ?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "'More Representatives, Less Representation': Shashi Tharoor Questions Delimitation Bill In Lok Sabha",
+   "outlet": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSk94bnp1TmNPbGpjSjBoaHhuWEZnamRrLXA3a2tLSENTSkp6alduTFNUWmVibEpKdWpScXlURlYySElGbmY4SkJWSkFSbl8wN3pPajVrbWg1TEZCTWdqT2JLcUNzNy1pMnRBd0VzLWdQdjFVNFdXU1V5c3pnZXNzNE1VdG9zUDh1emhoajc1TmhMVkJrMDNNZl9HVFFobnF5azZQY1l3RldadTZfeTlrZUotcjlMVUhHRXo0RWdodVRzLUF5dE1STEV5X1RKak9TbFVrbW5mQUhUaENjZ1g4MkZSRGTSAeoBQVVfeXFMT1ZBa0MxTW5hOXc3bWE4bFQwMWhJbTY4bHdaS1ZUT2p6UHNjaThSYU5UV0lUSzlHblZReHBFal9QSTNMeU13dWtDTWllU3RYX2dsQlNXWlQ1ZG9GdENrYWxIZnpuS0tySGtLVEpKY01aT3lwZmdHM0FDRERnYUhYTEFVcjNlQV84amMxZmsyNUpBdzlzekJsUlBzUG41QWNjbFUyUnBFRHpxUkZoRVdiTk1rQVFTdXVhZEpIZENJemZ5SUozWUU4OExkcUhaN01nVDhsWUFpcGdDRTUza3FuZmVjTTIwMlFyZ3l3?oc=5"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "'Disappointed': Shashi Tharoor takes dig at DMK over delimitation",
+   "outlet": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0IwbDBEVXhqaUx3aG1wUGJPY2tNX3J5QUFPaDhUcUhTaTRKajR0M1JSQjZnNmltR3I0VkVrOElOMElrazFsXzFwTV85RWdiQ3lMWXVUYk5WYzFEZzhJWHVDSVFIckQ1TjRRQnN2c0Y2WUxsemx3RENXS2dSeGlEOVRUODZJTVgtTmdSbWVFcENNTzdWdHJ4bGNlVktxTWJyWnhmcXMxZW1ucDNwZTdmcERaX1JQVTTSAbwBQVVfeXFMTXF1enFlcTlFOXZtZGJqci0zQXZZU0JsdndGWTczY0t4WFVyOFhYQnRfblZ1dHN0SlpJVXUzaVlqS1F0V3gzOXB6TV9HblNIUnhhQXdXUGpHRm1BeGRHZG82ZXpDNmhMQm5SYXJfakswSnVncUw4X3RjYkdsajFxZHBpdmFCbmc5OHNoZ3o4QXZaLTk0WHJMNThQbnlGQ1Q1cmQ2NlRDZThOT3c0UlBZbGNTMkdDWkFLLXdQVk4?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Shashi Tharoor rejects Kerala Congress factionalism, seeks new KPCC chief",
+   "outlet": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYXJmcV81dnNVVlVjaGhha0xsWlk1X2xsU1JIbjlGUmZ1YlRfVjhQMnZMNEZaYndMSEdwcXltNk40LS1BRWNQNkxfX3JEQVkwT2tRaVBXUEFhVVluYi1jMjM4V1dRTTA1SnBsZWU1SDZIVFd2bV9idEhvUTZOVHo1NmlrUHlPcWtmZXhUNVNIbVJqTllxQjdaQlNOazhrNlBVMFVUODBpT25BcjlBQW5waUdoc19GWmpHbUk5dzlrTlltWlNZR0Q2dm4zbUJLaXfSAdQBQVVfeXFMTVdVTUtyTFFkY0FXUzllVUdVMlIyaHBTcDlqazAzbWRiN0pxWjByb3Izcm0xYXAyTTN1SHVvRTM4UW50V2lzRndEMTdUbU9GRlFRT3VYdjY5blowRGY4cmFuTXlrVnF3eXlzVzRjT3ZYaVdDWUc5QlZOakZpRzc1UW1NTm9kakswNVFtSWZYRmR3UFA0NUVPR0FSdTk3YU9yNTZfbHRFdGVDdlNBU24wZkhKTlAyY29PRlQtbjI5NDZYcDliQmpDNjY5eXlsSk9mS0ljeGM?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "All UDF parties are represented in Keralam govt; I'm not part of any group: Shashi Tharoor",
+   "outlet": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVHVINnA3SzFuSnU5UzFlZThNSm9ERXl4YzNwRk1kYkZ3akJMN0dqakt4SkgyQk5sY0VfY2xXRGxYQWhMcWhYX09vOTBiSU9GRzI3Ti1fYkRWUjNPZGRTMnB5T0pXQTI5YVF0TndsVU1xWkUyVXVzSXVTb0FzX1ppcHJwdE16YWNGRmlVbVBsTE92bTFhUUJwSW1NRVQzLTY4Y1BjRXd3UlphQmpFdXhNRVhnSHhGQ1k2bGIwUi1jajZ6b2lkNndycVNhMEU5MVNvdmprV2syR0YxS2pGYnlXekxDRUpFaXRLM0Z5ZkRMeHdQaFVGTS1mdC1B0gH_AUFVX3lxTFBPZmY5N0hRODJVc1huWFFHTDQtNlZkVEhfOElZbV9XbTh1UktMTVlQVl9vUE9MbWV3cnd1a0dQSFdhTW9PTGJ1WTIxSXJsaEJEb0hSSlVidW1KekVZVGhzRFU4MlR0U1RMZjhaVGNPc2hxM1JhdHhFZ0VxeVFQWk9TUjJncElfQm54eVg5YU81amJQRzkxVzBtTUZ3OGFyUUZTODdfa3hpSXFOUzNzYnQxOVZ2WkpPVm55MWQ1SlB2Y0MyLUxaSVphYnhnNnFPRUQ4Q3d5Z19iaU5WUmVlMGc1a3UzcXFoZWNJM1EzOHl3dVJ0TjdhZlg4S3JYMnpBZw?oc=5"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Shashi Tharoor Plays GTA-6, Team Shares Video; Here Is Thiruvananthapuram MP's Eight Words Reaction",
+   "outlet": "NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSG9hVkotTC1pakxHMHd3OUUwTnRpckQ3QzYySUdkek5pVjBkei1kaUpyN0pibGJhcVhqdldfR0dFOFJVa0NzemMwYnBCY014U0VYZ1BNbzRNYTczMDE2WEtoUi1UQjFsbmlMLTFTQ1NkUlByOHBOZDljQnNXVktEM1ZMQWhIbWE3MkhQVnQzeUV5X01aSWJTWHpxak1JMnl1S3pEeHRXS2h1Zk9ERWVwX2lYMlZpZnZXdUxLeEFRV2N5SHBxVHc?oc=5"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Shashi Tharoor backs Rahul's stand on Israel-Palestine, says it reflects India's long-held position",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbDlWV0RpNWhhTml6U1B2c2dLdkxqeE1KMVhwMzFYdnZLUms4bGw1R3pweWpUMVNfR2V2by1wLWpKcmVsUDhSWU5HWjZRdl9DaVgzc3hwbmMtLUIwSi1VSEpPeVN2Z29xSlZZWEdGQVBrMDJZaWl4ZUQ2U0lzVFFYa21tNl9MNm5lUWh5U2Q5WVFFMFR3NXpTRGF5bTd4V0lmS0JtRUVaUXlzTzlGaWhGRGZXTzZWN1dHM25iQWxSemdpY3oyWTZ3VDFGYkQ2SDdkaTJWcWFuWFJDcm93SHBCQdIB7gFBVV95cUxQOUJhWkZZdGlzV2lpX05lVlNtVWpjaXl2NUozWlI3QVI5d1BPYW1jM2dULUh6X0ZIb0w1RjMzX2FISjc1N1hVMnJhUkt5TXI2WGl1TTRBMUd2VnFnZ2I4M0Z5YVNpVllLa2ZKQlB6YmE1ZWcya0QweXJGcU9CVUN1YlRqMmpuXzRVdS1RaHcwV3dvTGZuTXZBd2N1aVdBMXdjc2NyMllxMWpMZVVRNUxrWkpaZU5YR3diOTRNb2FqYUxqWElyZk5fczBxazlValZ6dUI0Mko5XzEtYk0wT2NfRE4yUnh0UWFWeFE4Y3hn?oc=5"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Shashi Tharoor tries GTA 6, says 'not for me' after gaming attempt",
+   "outlet": "Mathrubhumi English",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT0I2bWhzVW83SkFoX3RLVmxUaXBzajdsODY2cmtidzV4X3I1MVZaQ0E5RmMyMVA4OXFrRHlXWlRkZW9ZRDZnaTZveHpaU2twWTRwZGRjbmZYQWZZRUJCWFVucXcxU2lDSllqenBzMmZVUVZDX3FOVGk2WTU0T2Y3WnRVTVZsakM2SW5QUmlKMGdaMmhnUWJiTk9WaWt0bjdWOEp1THZBZ9IBrAFBVV95cUxNT00xWFdOaW5UZGVMQlQ0ek04cGNaLTQ5RHRBUG9PVlZjM0gwbVZNVXE1VXU3cWJQZUs1R1l0NjZFT3hFYTNjbGNiQUlFdlVpdGFJSTNWNVM4V3AxU3c1eXhiSjhsV3BDVGVFc0Ztamo2YkVOUU9ISDdBbmQzdjlKWlNraU0wSHZmVk5NS2gxYUd0X2ZRWGdpQWUxTmlVcUxPblRKNGtBTGM0bm5B?oc=5"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Shashi Tharoor backs Rahul Gandhi’s stand on Israel and Palestine",
+   "outlet": "Telangana Today",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWJlUkxZMXA1bzdRd1lmb0toY01tbEZ3SWh3OGpBejBkcF9tYm5LQk9vRVVyQXhXeTZUQjlJb0RWSkJTelhVZVc1a1UteGdFSUw3NG5pbWcyN21IeHJ3Ymo0OU4yOXZLRTViT2JBLVdOdWJzMXNHbVFUd0x4cEU0QzRRcjVuZGw0NmlGV19VNmxvTEp3NUE?oc=5"
+  },
+  {
+   "date": "2026-11-11",
+   "title": "Sonia Gandhi’s memoir sells briskly; Kerala CM, Tharoor among first buyers",
+   "outlet": "The Federal",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSTJmaUxYTVllRkZRYWRZaDFGcnVBeHk5SXBYZmtSRlNvY1gzXzBRMVhTbm5MUUJScWZaTnZRckxJRU8yOTFiWUJyS29BRl9sWS1UMllXdFNvdXNzc1pvWmtKSnRDZC00Q2N6eXJEaktkRXhoVWJINEhENmVjYVhFUWh1UC1XUk5fWENwWW9wYVdtYkhuTDdFZTFjSjZ0eE12c0ljRjBiREFHMHNtdXhXa09B?oc=5"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "Shashi Tharoor hails Nithya Raman's Los Angeles mayoral victory",
+   "outlet": "Mathrubhumi English",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXg4a2VYTzNJeDVBVGpsRk1KMlhyVEplLXRvbktadFJuYng2cnR3aW9oTkVrMHVRR1BOUU5VeDB1RmhxMVphWU5weXZRbFhFZEdOYnhnYkhSZnZPR0t6MV8ySTNINWRTRFRPbkQtS09WcHl3Tk9fNURGSzh6Z29ya3A4OVk3VUlXS0ZFUXhQUzV5UTg3WkotRmlZRXlzWDNZaDc40gGoAUFVX3lxTFBBZjBYbUpoT0QxRmZLY1hRWGtwam5fT29uVTZHWFc3RXZyV2M5ak0xT2VlSlppclROWWRWUjFxNURpRXpPVXBnUVVoS252dVNhelJ0MW9JaGNGN1prVGQ0N0JlamlyVVNKS0tScjROZUQtbW1nUXBxbDdwWk1rdmVyaVgyUkxWaXZLX3EyNTc1SDF3aTZnRTZraklJN1l2cFpuSTBqS28wTw?oc=5"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "‘Daughter of Thiruvananthapuram’: How Kerala childhood shaped Nithya Raman, LA’s new progressive mayor",
+   "outlet": "Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmt6bDNhRzMwOUFOa1ZNVjNXVTVXZ1drZU1uZjUtVUpfSzdyYk1xdGR6M2hkdkkyZHRsckQ0elVaVjNUUFNWN2l2REZDT0ZaME9OckhvQUV0VlNSdWFvc0x3RU9tdl96cHB5YnFYOEZXOVk4VWFySTdITDhqUlRnYnNyb0ZJbW02WkdpVlR4eUN1OVFZTlZxRTBNLUE4WHZFSk9YOVZUWdIBrAFBVV95cUxNMzNKVjBXY01lZC1hbDdiaUppYWh0M2FFOS1feTVQbUtVYUNoQ2NwUnFUU1NTcjdybUxZS3pDaVFySWZaNVRVWlRKdEd1UVNWQVN0SDZ1c3QwMllIWGdndEFVMWlFS2o4NjJZb1VvM3owTkRBbWVNTFBBTm9DX3JrZnVTZFlhNXZIV0VUYnc0N2pQZ0M4MnhpbDlBakNFT0RfUFpNWTk4T0FJSlUt?oc=5"
+  },
+  {
+   "date": "2026-11-05",
+   "title": "‘Daughter of Thiruvananthapuram’: Shashi Tharoor's shoutout to LA mayoral candidate Nithya Raman | India News",
+   "outlet": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcEJka2szQjRzSVNPUTVkVEVnM1M3NW15WDhhNUF1MXd1ejU1T3J4aENLOGR5ckJLcEpPeU5Wdk9CeWE5OWRmSnE2b1VXR21CaHNaUjBOVXBlc1lyZldRbGxwU1JYei1tZlpzV2s5WnZzNzZjTUV1aXh0bmwyM3EteEJxbnZrSVdSTjU2RFlVTXJ5eE4yR25HRUhmVWxBa3k2bml4b21sQ2JJQkEweng3RlZDSENFZzkzNWJsNnc2RXlPYUJ4d0o3UnoxNGZfYzBLMTBTazZFQkhMXzYwQnpUdkZaSk7SAeoBQVVfeXFMTWxCUW1OWG44QmNoNlJqZVFSMzRfVzQ0RUw4dV91ZkVteTlIb1hvMFA3MTJhd2ZubFNIUlNXQ1BzenVRWmtxRm9jVlh2a3lLNldmMC12d2p1R3ZUQUx5Nnd3Ynh3YmZCNGswTjRGLXB1MUx6NW5YTlZSZkF6SUprc21VQ2VoM2I4cWphR0lfSjdwMDdIdWZma2t0Tk52cXo4OVFXS2RBQ1JaMTktb3NBMkZkQUlCaUVETl9ZUnplbGM5Vmc0MTFwR19VYTBvdGhYZ1ZpdktoeWs2dkl3dmVIaUQ5c0JFZ1VWV2hn?oc=5"
+  },
+  {
+   "date": "2026-10-22",
+   "title": "'Not a travel agent': Tharoor amid row over Rahul's foreign trip",
+   "outlet": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUlR4MTU0ekctSEt4U1NBTlUwUFNLQzUydFlncVg5WE5vVVA5RW5VQXJBT3p2aUFKRXZ2VmFEeFRuVDFGMTZsb0prbFFCWG1aZlNDQkZRZXRFNjdzbG1UVTF1OUZiaC1yUEllbTNfT3JEZmMyUDZPUkN4Yk5QYWJSSFBEcVJGM3Z6U1RzQXBoVlNMMGVQejkxX0hzRlNMSHNWbXpjYzI5YmVTYzB00gGvAUFVX3lxTE9ZU1RBMTNkRnFtRUdKRlF6c1RnNTJCNmxVamp5UjB0Z3hCdzQtUXVvblNkdU50SGtWUzJQY0lhZ29iT2pPSXg5Vi1JYllzUm9JZ3pPcEI0OUhSSnl0XzltU3luOXJ0WEx3ZGg1RDREVDFfZFNFUXVVZlBsOFliME5QRk5QVkZsZEJUUmgtaTZ2SGowc1dvYnZCSWZ4dXV2Q2FWYzI4SVBla3J5X1lnQ0k?oc=5"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Minister CP John, MP Shashi Tharoor discusses key development projects for Thiruvananthapuram",
+   "outlet": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPd2NWSXlraHZTRFVzcUNNc0hwVDc2V3Y0dm56SGlOMFhnekRxSG5kMEVna3JtZTNRejJMcWtsYnBmNjhHSUhCaGxhZXJTSl9ucVB4cXo1ZkZGMEJkeER2dFQ1UTNsQ1dDUms0Q3IzUEUzdGhYQjJQTjBKdnVCWlh0cGc5SkhvY1Y5dVAwSEV1X2c1VmZsT2FQeXE0NGt5RUozbTVDQWkzYjJ4eUxnZkYtY0tBc0drUV9PWTdwUlpRTUV0V2F6TjdObHZUcXhfekpsajBYZGFPb1hjM2JBV2RjVkw4b2ZRS2hLc043dFZPRWVrSEw1MnNMX0Z2OXBweFd6M2U1VGZHTnRHUdIBjwJBVV95cUxNUnpsSjdZVmhfLWFsM1R3eldYT0pET1V5OWpMZWtwa3ZYYWt3U1pHYTFlTXFPVV9CNWlJRG16aE85VnlYMFRlRHQ2SEZ1NDRnZmFLeE5kZWQ2TlNwRV9McXpwUlBQcTMyOFBhTjF2QWZvWk80dWp0YjlrMGlmeGhnRDZZMkppWjczb3JFWVd6WTdaeWJhMVN6ejBFSzAydVpUeDhzNGVsQzlhSUxrT253V3BXS0xoUmduWGJ4eWVFOWdBR3ZEenNNRDZtaS1BSTVhMmJuLUNncUYxc2hvelNlZHYyRlQ1cEJtMERvTFd1eTFJeG1yWjNKYzl2MGJJWjVNQ0JIZDVEd1N4T2ZYZ3pN?oc=5"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Kerala Pursues Central Government Assistance For Thiruvananthapuram City's Infrastructure Projects",
+   "outlet": "Swarajya",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSUZnZ0RuSHNLTUN2T0paNGRmb2J2T1BoT1dSNldCUHBvNXJ4S2RYd0dYUUtzN0FmZWhYSEh2cS1KakZTdDdQYzBCX0YzWDEyUE1kUjU0bE0xcUFnZVYtV25MN2Z6NUhXckNiSGQyQW5oWW5kajkzNkQ5bkVOVXBNYXM2T3NxTElQQ2RDbHAxVlA0RlptUzVXanVNbkhsOEc5TEltaFlSbVplQ3p0eTFkUFV0cG5FTmludmxONFQtbmVIM2tSUnZJd3hyQ2paZm9vRWfSAeIBQVVfeXFMUGI1a3lPaTFaSFpVN3ByMmtuZmZBQ2VHUHFXZjRBOXhfOWZTYlBRM0s4MnRrdC1CZElNN19ncDF1RjVoN3FyYzh5QUJfLWJ0czktWGUtOXdscm1xVHZSTXlqbjRBZWNMUm5nY0VPX3FoUXdvQzg4V2Z6UU1KTVRySE1QNkFScElYWXMtNFVQODlTSzFSYVRuWkFMUDFEME1JY3lialNBU1VlTzRUWi1qTTNUUTdUdGtvNkJGaUpsRWtFdXNCa2FfNHRPOTRjZVh0Ni1oR3dHYWNjcjFmMU5Wbml1Zw?oc=5"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Keralam to seek Centre’s aid for key Thiruvananthapuram infrastructure projects",
+   "outlet": "ET Government",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMHRJTjkyTEZiNjJqaHNjMFFVV1BLVUZrSDJJNDRJZWgyTmlEY19tVVNWRFAwZ1l1UWtyQ1BVbkQ4WWNOM21LUk0teXJtZDBPZGMxX2dVaUVnQVJtcUZWOGRHZThSTHFrd1YzT3V0WDdvUUtFZWFELUhyaUtseDFFMjBJZE5DVEFQQ255a0xXUkl6dVlwZ3dhd0JpRmJUZl9WYXBWVkEycEkwdTFIeUp2cUJra042WXhFaWxkMkxrbjFVN3drSldTenRnek1QMUhjMnRMaVc3N0MycnFMS2J2U0FnU1ZzZ3pT0gHuAUFVX3lxTFBfT1l5R2Z6ZUZwUHZCYTg0VjNWaHVoMTZMR2tCR3NzMVB1a2dpQUlkNlZwd2ZacVhxRkllUXFqRk1DNFJaUHlTMHQ4LUlKWUMycFRGQjVjUVZONl9sZnNJUWZOeGtRWUh6Tl85NUlmUUdHckYyalc2OWltbEo0NXh5ZlZubmtKYmwySFVoT3NVRS1SSHIzdWtZOEJsUDdzakNua2JGaXc2MnpQUXJtdE05eS1ab0o4VXhidUVUaDRtUUFmM1RBN2hLRjQ4ZjA1T0pyTVVzeUtvclNueWI0NFROOThTdDRpYU5ER0pCV2c?oc=5"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "BJP-led Centre taking away voting rights through SIR, alleges Shashi Tharoor",
+   "outlet": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMGFwTkN5MU1sTHEzel9iSXhFNEJua2o1QzBHY0E3a19pZDB6ZDVwd3Y0Q1JsU0U0VUx1ak1wMmdGNjR6NTE5RHdpdjBJQThhUGZMZ2loUG45ck1NakFKNFZPbkNpbVY5c3lrOFFXNzhpeWR2UjBzTjRucnVMclVqZmhhMF92RUthLWtFekNjNUV2b2t5cXJEV0tENEN0azBadE5KdFo0NzBsU0RrbHVwQVJDVVZ2OUhrRW5VcTZ6VFNGOF9nRzFkYmc3M3ExYmwxckZpRkhINUtuSTgxa0HSAeMBQVVfeXFMUHlFZzJEd2NNa3JoOVFkNmhrQ05Md0tRR2JGZDdSakZVZjJ5QWJWUkFjNzNIeF9Kb0ptaUp0WnZJRjc4Vldoa2dwWlB4OFN1NW5sUWNIcHl5aVJHRUdXcXNIY1dJRTlndTVvY0UyY0JTN0xRa1ZvSFppODhydXR6WFNjdW9lSnRoLXBiRXpaNGJaazRGdER4cFk2VEhpclhKeVh4T1d2SklQbHNoTGlBUkRiaGRtcmR4TWdrVDc4X0pVZXlBUmNUc1pRbHhXcmxXOXVJZXRsX2pVclZ2Smd0X2xDYWs?oc=5"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "‘I’m not a travel agent’: Shashi Tharoor on Rahul Gandhi’s foreign trip",
+   "outlet": "The Statesman",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLV9RS0hIRFFuT2ZfS3hzZWdNSmRiSmh1emQ2dWR0N3laVWJ0M0FLZjdiY0FWSGFscmJzX1hJejhVR3l0Z0c0enYzNkYxUEJwU1Zaa0U1VlBsWW0yUHlQWTI5REZIUWNmdDNSejdBcGZyV1FRMXJPOUo4N2JOa0xLM2p0N0FvcGU0VUJUTXdEVmpicTBHSVpfVGxReGJ3OERKY0V3ME0wYnVSNVhtWGRjSzBCUmVMTjRY0gG-AUFVX3lxTE5XS0FkME1SN01PVHZCd3I4a0VrczZRUlBJc08wZTBLeVVaeGpWV3hzMDFmVUdUY0lOSVUtaFB4ZTVHZUF4bmU3RU12Zk5UQlZ5Y2JFMDluVnA1RVdfVW02a2VuU2QzODdvcWVxRFlkUlEycWtqUVplT2x1WDVnczJHWDdtUFBkVDJNc051VEtjekVhYUlyRThCMHRlMTlJRkJkSHR5YU92cUtnRGlRNW0zTlFlRC1YLXc2OHdWMkE?oc=5"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Not a travel agent: Shashi Tharoor sidesteps questions on Rahul Gandhi's Vietnam trip",
+   "outlet": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMkNRTVF3V2xvSW1ZRXh6dENFS0xOYVNtUy1xNUdiR1JQMmpJUkx0TVVZZGE2LVhndzdBc2dodmp0dmZ3YWNzLTNKcjQ4OVlweGMxT3kxSVItRDJPQ3YxNlp0Rm55Y0VOSDNLQ0lKdktQNVRZa285TTAzdi0zRG1WYW9OR3JXcUZ3cXktYmtVb3NpcFBXYlFPV3d0Sm13bVBibWhKRy1iWXlmZExFSU16Nlg3azNKSHJ3UVVhYmFoMlEwcHlQa1FEU3lLbF9mQVZidkpr0gHYAUFVX3lxTE5CU0Z3OGJ5RmNscHlwSEdCNUxJSXZjaGoyLTdJTUZxRnVFUkVkanpoUXNreFJvcFdtTmIzYmNPdWM2cl9ZSXZsZ0tUTU9FckFqWGRZWkJsNUNBeTRTbVNocFQ0amJOUndrak5ON3V2T0VRTUlpb1B1VzVTSklDRDdMQXlKRkJsaG92UjY5UjE3TWlMbzBwQm9PclBiY0gxLU9DdnFzSU51VUhHMnBDdXhYcHhWdjhDZXp3ZDB1SUFVQ0xEZVF0WkRSNzI4X2xTdFFkR3F1QjZGYg?oc=5"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "‘I’m not a travel agent’: Shashi Tharoor on Rahul Gandhi’s f",
+   "outlet": "Eastern Mirror",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXZDWkN2QzZ0TVlDVk9qakJJYWlsbktCcVlEMUdwU2UyNTdPUkdlTGhidlEwMmp6SDJUUGpTbDBsakRHUUE5Y2FocHJQZ1BRanJMR2RoWVlzUVNLUmxqQmxUYk1rZ055OEJWRnB5WlNEWnVKU3BINUdEOFFCd0xUd2M0VFFtTjkyS1JacnFpaUxvU3VCLUF3bzZwNUZnU1l0T1haZ25Sdw?oc=5"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "BJP-ruled Centre took away people's right to vote under SIR: Congress' Shashi Tharoor",
+   "outlet": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZW5yWGtNQ0pDWmxMZjVqZlI0WTlUQUFQNWM1cFJKNlZ5NGJ2NzRLc2F2RU5GckZQMHRBRFM3b1hKVkpvNVI3NDR3cVVZMThfYWNHdEExd1FmeXRGN0M4MVE4V09IbklFS05IV2xXZHNNbGFYbUxYUXhyaHNfSWFvajItOE9hNTdNekktV3Q2N0pKS0Jnc3piT0d3UHNqcU9xNEpCTFRydFRUVmJ6TTdKckNvUnNETm9ZYl93TFg3Z2hwSzRlUDBpNjAzZk1yaVlicmFiZEkyanMtZWowcEU4TFF1YndRcGPSAewBQVVfeXFMTk9IR1pZMUpRMHUzTnE4eHc2bE5UdkNSTWpjb2xkelR2MGtfbDFmNjQ5aWVsdUVESUdhQW5maHpRMVZCcDlnMnMzZmhTY0EwVnZCMTVUYlVibTB2b0FRcXVJSl9SOFNHYUZmcEZsM09mVjg3cjNaZk1WZE01V1ItaUNBRmtiMlVKTnJjZHpZV2w3dVhvLWxTUEg0ZXJMMk1hRzVpRHlUNGNMN1dCVVlUZ2djSXA0WjRURV9QTHlYT0ZVaEZfMExnVXJheXRWNmp5SWZORGdKc0RMQmJjQ1k5TkIyQTBteTQ3MlVpTGk?oc=5"
+  },
+  {
+   "date": "2026-10-21",
+   "title": "Tharoor Says ‘I Am Not a Travel Agent’ On Rahul Trip",
+   "outlet": "INDToday",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10N3kzMXlnMVVnNG5XNGpFRVQ4VTlVOHlsZ19NZVlCUW9hdmk5YkRMeHNoVzVtVThuWDhLQmY1WTJMMDE4al90WkxOQlBXMmdlMDczVEtUVWFyVkdOblc1R2dPOEpwU1hGdU9rZjI1clppbUg1RnItN0pxamk?oc=5"
+  },
+  {
+   "date": "2026-10-15",
+   "title": "Shashi Tharoor's meeting with Neha Bora: 'Are you crazy? You seem to have lost it. Big shame' - Why Mohandas Pai said so",
+   "outlet": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWjVvRHAxWlloZ2NYY0M1aTFkQU9iaVFHVlVDdmZHZHNrbjNScUtNYXV1V3l5V01YZ0xrZ0pDWWVYN1h2TkFyYWJwTXItNDdKa2Y1Z3BSY3FucjlnYTRLUFdaUl8wVzZ6QmVzd21fQkdNRjhJS3gwTVB0QWt1NmFybkVLRmNqOWtHUG0tZ2Z6eVVMNGYwaVpabDhKR2tEa09WR1JZbVFjdmw4Q2gyUUR2bVRvQzhJS01yYVVMeGs4di1SLXlPRk4zMkJUcVk4WlZBdUc4Q1JFazU4ZjhudHhiTnBCZC0zQ203U2hzMHJpdWV6WFhTdXdieVN6RXXSAYICQVVfeXFMTUJiSV9ja2pYbXJrSUlEXzZkdkFUeUJXbUNQUTBIcDlBbDJwLU45bTZVRlBtSmdVQUxaZnNFLXNrVi1KZFpOQkp6dk41UVEtQ3JyXy1MX3N5Sm50RVZleHdQUGdydUZSWUY3a0VuTDZUU0IyY1Y4S2xETTNPTlBGQmZGa2dYb3Y4TEJjMHVoVUwyd3VZYWZuakg5S3h5QURUMXh0bGFLUXR4SUluTHdnSGR6RnZiaE93Qnl4ZUlQemtKTHRPU1A0WXY3V1JYVzB0ckNTb2FZa3BERmVvLUFxbm9xMldDWGZ0cVZtLU94Y3JlZkxTWFdwOEc5eTdPNmc4YXRR?oc=5"
+  },
+  {
+   "date": "2026-10-12",
+   "title": "Singhasan Khali Karo: Shashi Tharoor adds to anti-CEC voices, says this govt will go",
+   "outlet": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaGVyd041V2htOGVadmR3S29kX3FUSVFMZHdWdV9ZNGlvVExETDU5NF9ON3hPckxjVUFXTWEtSVUtb3ltM0JYSGFTdkVodDhxLUVuUjg0SzVRTlM2ZXUtMlpDYzRNMW9tR1JMV2VDNXpyYmpUdTh1RElvYjBwY2xNanRBUkluNkJIeVgyX0tNcl9NM3FLOVFYQldfaVlObW5PS3hFTWpZa0FPb2dVdWo5TG1lcXVwd3RKQ1VKcVZtSEUwYnN4QlI2TGtOM0hmRWpoWGtoWWtXUm92dGVjUllaNjU2ZzlpVUc5VWfSAe8BQVVfeXFMTlEwcXVudHZvcEVGN0hJN2VVaHA3YUtoTzk4V19GcVVqczlqZml3bWUyUlpuY3hILWtydUs5clJmcmNaclNsd1FQdkJVbkJEb0NIRjJSdWw2clg4b0dJTnRxWm5MZDBiaWNZRG1ndVpvUkxpSlVBSFRMTWRjeldOUlhuZkhCd3FpdkZRSUVBZV9NbVY0eHR6RUtQeWNVRkkyUkd4WHd2LWtmMDZab04xZ2g4Zk9rUTJuWGtjc0UxSURld1NRR1I2MzIyTUhSZEtna0tUc0ZIQW53U0ZXSWxhQlFrQk9nd09KaVJMUVY3WUE?oc=5"
+  },
+  {
+   "date": "2026-09-28",
+   "title": "SIR electoral roll row: Shashi Tharoor calls it a “shocking situation”",
+   "outlet": "Mathrubhumi English",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNU8xczJMX3BZeC1PMFUzQnJpSEtBYktSUm9tZlpnMDB0T1FzVHZsWFA4SFJsUWNPajZtSV9iOTRqaFVTNGVoQllMeDRrTXRNZG13S214RU0xODg2S0F6MDVUWlhNWC1zaU1mdTl5a0Rfa1NZdFpXMkFvcXFFbGpfYkpOaTMybjJoOU9CSnp3TVdyQ2trQXhsMTFHUnViVDNRdlFMVHlmbW5odnBk0gGyAUFVX3lxTE5KYkhqMDhTUFZGMmo3MWY2b3lJSFdRcG1GOFdUeWFDRF9QYW5pM3pOYzdYTnVibWVuUnpBRjRZdXg2Q1I4SWtYalJ5eUNGRE9aUXAzZi0zdmlVZU8wdElyWjEtZHlWcGM2Yk9HY0FYMG9BSlJvdDhfT05MMGhQSUVLczlhNkZMTEZjVDJsLXAwZnl2dWxwMmYyMFdvcXpJUElkV2k0amJDcVkzMVRSOV94WGc?oc=5"
+  },
+  {
+   "date": "2026-09-15",
+   "title": "Super League Kerala Season 3 to kick off on Sept 25; Shashi Tharooro, Prithviraj, Sanju Samson among big names",
+   "outlet": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbnRfSWpUbnNqNi05SU9PTWxKWndDbGJLZWUwVzh0QnNBczloZXUxMWNkODQzTi1KX212NzdPTUVhVjNVUVVFRy1Ba2dEVHQ2Q2czbVoyZG1ZLTY5TDJYdkRwSlprUHVnQkVTd1NtYVNQMUFpcm5PbFlxNGtoTW5vejhPSlU5NDdPSVRuTnM1cjUxU2M3eWpkOVV0c01Ea1lNcnV4NUZwWk96MG1wdlh1Snd0WFBMOHdiM2xfZ3pNV1dUbElwdGJtYkxGbDEyN3lVWk5WbFZkUEcxQnZlejZrZHhtUzBRaXZRWXo2RWRnRURXRUVWdVhvZ1lxaWY2TkVSdzlNdS1R?oc=5"
+  },
+  {
+   "date": "2026-09-15",
+   "title": "Govt to set up Kerala’s first dedicated container freight station at Vizhinjam",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdXJoeDA5bHljTGRrZ2o3ODlicWN3djF3aU55aTVoZDBQQ0ZNcjRYNEl4WW80RWV6MC0xNW1DQ0pBMl9qblZXZVpQMEhXZ2IyMVFWMmpJY3E3THdndkh0VENoakFwZTBoUXpuMGoxU0otcW12blNpUFlEV2d4elU2TmJCd2htWkt5SFJMSXlsX0t5Y1BJemh0M3cxUWtIb0hab3FjRTJ6ci1Fa1dVRmx5ZndnOFhla0NMdGc1eHFIRFd1cXpuSTBMNHpVMFppX2FwWXpqUG5XcDZyZlRIVC01M3VR0gHvAUFVX3lxTE5lb1F0cmw5QjFRZXl4M1lhbG5RempFQmMwMzd0MHY3SWNnUFVJS0VGdWRnMmRES0NFU1ItYmh2RjZrb1hJRERIY1RZRXp5ZTBqYzl3UXE1SmpzX1pYQV8zX29pa3dBcjdqSFlRczdUXzU1NlJfU0J1OFp0dmY1SlZXMVdLb1pKdXJPX2N5NTMzQmRENzFQeVEzbk5qUjhFcVlraHdGNDhGYjlYdnM3U0VtYndubXhVaFFQc2VKWFUtbHpURDR6QkFNd3VqZDAwN3pfa0FXdnlRNTNiTzdVdWcwTzNxREJyeHk2SFdSZ0FZ?oc=5"
+  },
+  {
+   "date": "2026-08-31",
+   "title": "IPS officer Shefeen Ahamed dies; CM, Shashi Tharoor mourn",
+   "outlet": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0tJRU1zMEg5VHU0ZmlwVjdrTTFSbnpwMzhES0VXamd4bmw3dkJoSFpjOFNGb2sxY1U5Q205Tkt4eUlsWFRBcFFDd0RWUF9ETGFuU2pYeHBrV1NMenVsTVE1QVdpV3RLS0FFLXJZeHFLT0l3d0VnYUxwSW1xR1BsaWd2dFdITDZ6SHVWMVBDZERBZzRqTmsxVXRUVFVJNjRaZ3NCbXpWcVhqTDJYSkVFUzhfOEN2c1RSZXAtbzRXUy1TeF91TGlsQ0pNT2UxalXSAdQBQVVfeXFMTmtmQU9HanYtT2o2WWNNWDdyWExWdVpwM05jdXpralNTeWZxNGpyQjkxWFo2QXB6NDNwSTlBOEN0bU95c3B6akhzMmhpOEN3djh4bFg2UzdiakpHRTBXdVJSNjBoNmNqUnhlcUtseUUwZWsxMjJCclE0empqZVY2MGVfVUl3VTM1SlY4dU84UV9xMXFLUjVyZUpUX09ORUZ6WlNfclZON2pqbHlOQTdCS3ByN2VwWHF1UnVnTUYyVi1vVnNwNUZqaWFLa2NqMmJwTnlXSTU?oc=5"
+  },
+  {
+   "date": "2026-08-27",
+   "title": "Cong MP Shashi Tharoor expresses concern over Nepal flash flood devastation, backs India’s relief assistance",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR29VekRscTR1R1dHTFJ6ZXFCbS1STnJFNHowN3dYeF9xMzIwZHI0MEZzWXd0N21EODQ3NkpSazBfaHZ0dWlydU83RDBfUEJDZVp3WkprMWIySndoTlhrd0lMX3EwSms5cnJEeml2bVZfUzZsTGRpODlNanZzWjN5NXR2aFR1NGwyOG5objNyZUJHOWtnemNpN2JPRHhPREtzLWtEQVduTkhZaWhPVDJpTGJJYnNtRXBkV2NFMUlicDFXUzBwaGZOZ0N1WURJVUVJWUFackt0c2txc2JYQ1Q3Sy1KdGp3bElmYXJkSjVn0gH7AUFVX3lxTE94cTA2VWlBZFQwWVBTak5aVnRMXzNzaFRlV01qNUZsMkZjZjhuaEtEZWNDQzZ2YUx1RFBhMjNSSHlNU0U0QXB5Y25GR3VxZjNzbm1KMHZXTzk5Z3FnVlUtNUhBek9GWGdwWVB6NmJkUENPMmZ5ZS12ZWRIQlJnei1DZXJsUGVpSEptcnpDQmNQTlVpNU0taE5sdmhJWG1rRzFWUS1wMVZGa3VpS3FTbDhUdmYzNGhjWGp6b2Q5UERxdG82NXVzVHAyMFJIeWxyd1k3em9OakNzTW9PLXFBT1RCLXAzeWtDOVBKVlBGNW5sSkRhdnlBSzBxX2hz?oc=5"
+  },
+  {
+   "date": "2026-08-26",
+   "title": "Shashi Tharoor inaugurates Snehasandram Trust Onam event",
+   "outlet": "The News Mill",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORVV5b1R4SmI0WkJBQkxXRGY5UDk3T1FNdzYwbi1tNW5NZ0d2VXJFbDlmODFKN3dfcVhSNFJSWnI1blJxdG9CYnhWRGQ2Vk80SlV1ZjNOR1FoRy05ZUpEeUEyc19sSEVZT2xKV3dVcDd2TGItcVAxckdUMlRoQTFDM1FnVHloYWo1aXVLa2U1RmVIX1lNX1lrVTN5NS1lLUNsUWNTY2FMQTNoNmhFdEpsQURMYnBsZw?oc=5"
+  },
+  {
+   "date": "2026-08-26",
+   "title": "\"Most meaningful event of this Onam visit\": Shashi Tharoor inaugurates gathering of Snehasandram Charitable Trust",
+   "outlet": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRnhsLVNtRzUwYmFRbjBjeXY2TGM2SzE4ZENHSzJRdE5sanNiaGY4RWtuWFJYd3p5TEtkV3ZHTmxXT3NqaVJINjN5anV4VHVuVVM2WE5iMEV0TVMweFBWTDMxZC1ORjJlRW1UWFdVTnZOSUdkamNGVkNVSDk2MmtTcE5meWR5M293YlZ5UWwtZkIzTkUtTENSRTh1NFRDWGE3ODlaTElJT3ZqQzdWblh6dk9YLTFZMG9VUlJ0SmZyWi1sTjM0OENVeGhaQ2pwS1RPUW5YalpfYlVqOGRvQzN0eDlOc2l6Z09Nc0dTSzhFektPbEdmRjRkRTVLazc1N2lTbldfbFBB?oc=5"
+  },
+  {
+   "date": "2026-08-24",
+   "title": "'Disturbing': Shashi Tharoor reacts to Saudi returnees' gender bias findings",
+   "outlet": "Mid-Day",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMGt5MVdyWlI5VkNsY0p2b2VvdHdyLVhZRG41blNCMHY0VjJZbnZTMThRcW1QVFAySXZ2eXZDUUVhZU1zSzA3cTdPTktoeVpPZGlBQ1ZJOFptX0pILTVadGVLbkQ0Uk5tZC1NXy1YbndNOURPR2h5cXB0VG90ME5CYV82TF8zQV9yQ3hRTXE5RDVRXzl1UXppOE1pMWNnN2R4T0Z3WU5GY05reFZ1TllGcFFDcFcxbzl4MTluQ1phQ21EelEtaEZUWg?oc=5"
+  },
+  {
+   "date": "2026-08-24",
+   "title": "‘No respect for man who can’t control wife’: Shashi Tharoor flags World Bank study on Kerala’s Gulf returnees",
+   "outlet": "Onmanorama",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmhfUGw1bElrWnZ6VjdqRUxWQ2dfRndULXRjS0NZRW9ibVo0UEhYUjJ0TVR1U3RYeGxwczhJS2RTc241UEhKSmtSRFhWdDB0emJpQy1UY1hYX3RDVy11d0ZaRExDb0tWQmRxcTIwWU85YVNfb21mZzhoWUpaemVsU0t2MGs5LXh2dUhuenI3WG5fZw?oc=5"
+  },
+  {
+   "date": "2026-08-24",
+   "title": "Week-long Onam fete to commence in Thiruvananthapuram on August 24",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbzJrMlNROFlha1k4SGY4SjQwdDV4Z0N5bEs4d0lCTjBFNDIxZDBLMVZZN0wyeEJqemFLTy13enNVNHM5NEdfcllUV3dOWlZmb3pUa01uTmR4UHBVSk1uQS13b1UxRWVPM1p3RHpwbndYV2pqbktkcnFVQ1RDTURhX3RDN1BDMVNvUnRyQnMzRmlWeVVSWWIwY1NfMlpUZjNNZXFUVU1Ub2ZZU05nZEhxYUZSdXdZRmd1R2xJVGlZa2lMakZ4a0ZHRG5ab0pHRnZLTEdv0gHgAUFVX3lxTE83WkRNcVhmRkVwbmNUY3k3Ti1DdGxwM2J5SkREbFZhdkhiUzM4STBzbDh6eUkzWVlQZ1NzSldxWTlvTGQzd1Bxdnd1c1RabFVvRTZPZktySXVFZU9zY0RqaUI3b3M0RmdyeVlRaFB6QWxKS0lkMVYyNkJiOElpaG54d1BmcnBjTFR0ZmR5U29ra0cwOF8tQmxNdTJORnZYWmNzR1MwLVBjUkxna2Uzb0dmcjg0a1hERl9VckVRMldqRTZ2VV9xRXlzRko5SHRjR1ppa1REWnhYQzRJVURhc284?oc=5"
+  },
+  {
+   "date": "2026-08-22",
+   "title": "Tharoor says Congress should learn from CJP: Rise above caste, class and focus on common Indians, middle cl...",
+   "outlet": "Bhaskar English",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0JfMDhYVVBXNEtyN2NXc1FzZ2w3eUNSSkFadVM5NXJXX2lzR2FvZW1IR2IyOG4zNHFpRVVQNDZ0T0JScXE0VUxwWkJZYUtoLTk2N0pQQ3BfUi01b1pvOWJCOEdFalZEbjBueVVNRS1GcVVKY2ZUdGIwRGd1ZTJxSHV5Y1JyeEN4X0h3b1BLTld2b0hnbGpiRzJvN05LQVdKSkR1OFBPVnIyelNzSHFScVkxc9IBuAFBVV95cUxNT0JwYXpqNE81bngxZW5rZFZXMFFuR2JsWFFLcDF4SDAtcmxTVDBjOG05MVBkYWVPbm9RdjhUdlJKZzFMNTJyMXVNeGlET1JhOG1uRjRrX0dIei1OY1ZTcWZLeVIzQy1Od3IwbXhQS1RnX2lBRmlXNUZuUmoyR1JuR2FmT0xrV0NMVjRXOUY1XzdRbUhqTm44T21vOW1XUzd2UkVJbFdqeUU2NGZtcmVMMVFHdHFDaF9f?oc=5"
+  },
+  {
+   "date": "2026-08-21",
+   "title": "Cardinal Cleemis to lead Episcopal Silver Jubilee Valedictory",
+   "outlet": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaFhCYWhxRXdydVF4X0U3bzhITTJzc3U0UTVSUDY2clZGTDhVdEp2OGE0MUVCNXdWWk03WVdUdlprUTZfaFliQmF5OG5sMlh4bXhIQkoweEw2U2FKNHpjWVhxMi1Fb0FNU2p1NGpySnItaXNMRlpVNVBmZjdBT0FUcTA1TWJDZTdyNV9EQ0t6bm5iMUl1dzhkQjlJdXMyRFlPeEM5c2lSeVpPSXpvV19vTnNKYk5MTmo1MXQ3TzFydmJfYVZ5NG5JX3ZVTlBVUDJ4MjBDdjE3dDNCSzg0bkRrYdIB5gFBVV95cUxOVFJ6RWg2b3JYcjV5MU96WlVYaklwb3ZzMkhFTEVfQUpLOTE4SFo5R3htUHJJRmJacUgzdHlmSXFIVzZfeXhEbUNqMzdxRHpQcU9xOUtjUEhLMTV4N1FIX3EwZ29oSGVlM3YtZG9Ya1J3eHNmbDhLWFlBWU1NWnlKOUhiUmpNRFE0Q0ZVV3dhWkxXNkxRejFCR3N1ZHVpZXBWNllIV2NVdkpEVTNWUThxNE1oa1pHbDAxdEJfb3l6aWQ2eFJZanhYZWlnZm8teHo1YzcyQ0RaUzBuTnBHaXlTY2ZnZDB3Zw?oc=5"
+  },
+  {
+   "date": "2026-08-09",
+   "title": "Metro underground proposal likely to further delay project",
+   "outlet": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcWNYV3FtRmxwdjVaWXJ0U1F4bUFGV3BIOVhzS1NBUmpzLXdSVDA4QkZXRm5MSlNxRUo5bzBxajg1SmZXbkNvdnhIYkVETDQzT25NVVpKSnRfcHRIZnJBRWs2S0pVdmszRkQ4VGw2bHh3cUhFMzU1YTdJUGltd2FkQ25MQWExejdla1FrWkhBVzJBVk10UWZCOXYxY1N0azdQb0llRFI1Y09HdXlFeWh4WDQ2WVl2VFlwR3ZVRE5FN3JVVV9OWS1WM0RoSzhKbFBJNllpQTRPV0lpMjJ20gHiAUFVX3lxTE04eHhDaWlELTVlaEVfWXZQcnV4bzBiS1JHTW9QWThvY2E5em1USGFoald6d2RRMHJfRWgtOXZyRWxicTh3WEJFbXlhUmVjeEtwVTlURTJBTWdaWnFBdzhSS1lHTmNaQXZzdy1aTUtvbTVad01pcWhiYlNhYjNOb2dKSVRSdTBkNnluMFFwWXpXdkZERmJnLVFnV2xjeUpGb3pYUEx0S20tWUJJazc5d2o5VnRRRmkxQTJONzBkNVNRZWZ6ZFlyZkt0SDJHUTJkUlJsY1J4TUZWRmJtZW1PbHFkakE?oc=5"
+  },
+  {
+   "date": "2026-07-23",
+   "title": "Tharoor Urges Chief Minister To Back Thiruvananthapuram Metro",
+   "outlet": "Construction World",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDJhaW5DOVZhX1Q0WWlGVlh0SWZ3NzhvTzQyOXlWc2QxTDJBVFcyZElDWnlTdVE1R3UyRHlDUDFwUDlDcE5ZclA4ZEo5MFVhVkRYVHg0LVNxNWNnUllDcmotMHlET0JDYXVHZzVaS2RBZUlFRXRiOGRWUzRwdUFGNGg5MGY4dmhqdERaeDlvT0pvaDRmdDBKR2g0dU12Y25HS1p0aXV5WUFoRkZnNUdqYkRxS1Zna3pHMXdfY1hobjNZOGRlaGFueW85MW15Z1d5aDNSdzZnbGhJc243b3JZREZfdDVHdTdWQmpBeEJkXzMyam8wMU44?oc=5"
+  },
+  {
+   "date": "2026-07-20",
+   "title": "'Parliament cannot be notice board': Tharoor hits out at Centre for denying debate on 'burning issues'",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZzZURDgxVjNVdFpBT2tLOW9pM0J1LU1WekpVVkhaeEVhaE83ZG5XOTFzYXBpSkFmUkNfZ3AxelJPVTRjVDFhNVdrcEJsT3BuZHBINmFJUjgtTGVSQ2FqQU5mV256Zk5jU3pId2swNWwtSkU4TGhtMl90QkRiNVdPMklod3B2QXd4VWpPRlQwTW96ZDlnZUllaU5ncHoxdWpWYTBZYXdZOFpxRENaSXBsRVh1RHBjR3FKYTNCWTRQanVwemhLUFFpblNkTjg1NUpHcDNCaDNKYzE2LVVsU0lfSnNR0gHvAUFVX3lxTE53ZWoyNkhNcTA1TEpROFE2ZFk2SW51cndBVGdlSWpMbzhpQXZnZkZDSk53aG1jaXN6ZElDSER6YmFTV1JIS3lqc3Z0NFpDUmJqZjdIYmJaRFZCbEhCM0hGeGM2VU9tUGZTeW5PWFBILXJtaXVEQVhmbG5xN3Fwbl9kOFAyV3Q3eFVwQkZxdGY5UVlPdjI0Umt6VmdhTDFlQmNGbVY5Ry1heXZFOHdaN1p5U1o4MzExV181MFc3MmRsRURUeXpwcmxtaW0wSEFfUlhpdHlzZ0pEVF9mX3JUMDFtWXduM1NNV3JveGJMRWpJ?oc=5"
+  },
+  {
+   "date": "2026-07-19",
+   "title": "Khyrunnisa’s book launch function turns into a lively, humorous evening",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVy15bHRWbThuV09wZDF6Q0dhaUxYUy1Dd2FsTzBJTWRHUjhDeXRSS2k3c1RGR0JhTDQwZWtoOS1PTVVxS1ZCS1R6engxZm44Zkl3Qmp1Vm44VGhXenNKRXkzTmRhX0prTnJDanBFSjNDcjBEOHpMcDlLd2pNYmdiX29CazdmTzAyZFRIbVh6dDktZEh3aVZrTWtUcDk0eWx1S0tXOVRnd1hsTWJuTEVMSmM0VTEyT2tuRktMTFlnVXd0ZURlV2drMnNIQVlpU25HS0hGYVVsRdIB5AFBVV95cUxNR21KZXRyeWRZSmthTEtJWmx5cEF2OXRTWHNzMTZFOTdUMXFya1h1N0k4dVNGSEJOS0RJa2RLYlN6NlRCelg3bGFQU2NSQ1I2dzBzXzdwZmN5UmxjRjJKbVdtZjFBU2pwbGl1Y3Y3S2ZjZG92VkhjZ2h0ZGtmTi12SU93ODdDYWFtWWdIYjdFOWdRNnBwNnpIbUdyeE1nZFA1Y2RXRnJyLXc4NXFoLVFsbkNQTnd4cEZWQWdlZzB5dkpfVmhkZi1wTWJmWkJsOHlseGV2VVZ6U212SFluMjBXaXhhSEw?oc=5"
+  },
+  {
+   "date": "2026-07-18",
+   "title": "Shashi Tharoor lauds Kerala Fire & Rescue Services for 'highly commendable' job after being rescued from stuck lift",
+   "outlet": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPYms3bncxTG1uNGI4VS1JYlR5czBzTVg1cXVXX1Z1NGpUQ2NnUXVYaWZ2Uk1oYmNNa3lETFNfRjNBeTE4eVl5X3dFOFJ1Wkt1UHNtblc2V01lbHJDamtOeTVFeWhJTHM1amp5RnRGSzY2akxBMWhsVWdYeUY2UmNNUHZxb3IwdExkVmQtZXo4eTVmWUhaMUxCcFROUWs4eUxoWmNZUlVQRzJUZlhwT3E0Zlp4NVZQNHhiemo5eHdLOUhsLUN0ZDBycnl0Z21PQzVsOUlDQmctZXlVdnBZMHN1dkN2aEY1Nlp2ZnhkZ19JT0E0em9YUTNlc2JNVjIxSHZ1Y2F6Yk0tdjZzLXZx?oc=5"
+  },
+  {
+   "date": "2026-07-18",
+   "title": "“Huge Thank You”: Shashi Tharoor Steps Out Smiling After Being Trapped In Kerala Hotel Lift For 30 Min",
+   "outlet": "Curly Tales",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmROTFE5dFpCcloyQ0VHdjhiRF9KMkxqS09Sa2VBaS1SOV9Uc1VCR2pTNFQyN1Rsbl9JMlliUmI2OVRiSHY0dk1uSld0dUxuWnRPZWZfU0MxdHRCYnE4THpYUVZSTWdzcDV3VUlmNUdvUjNrZnhJOWlYOGlQM25LVzY4LXdPcEFfTWtZQVRpZDYzR1E5N21VdmhvRGtYcFBiaFp5SktlMktRbzQtRzE0bW12X0RIWXBJb2NDRVNkZlBuZlNWQTZzQWtuNnNDZjRj0gHWAUFVX3lxTE5nRV9hSXhZdGRNcEFxT1BSbkZlNmxyUENjQ0VDcnZCVVpfNGF0WXNKSkt2VTJ4RjFZZDFCLTdUdS1ZNGZ6NF9aVFZlbkU4dnJXVFptR0V1NUxMbzhxU1pYMXhIT1FONlVpd1NaOXBMbldvX05pb2JZV0FCXzZ3RWtxS1NuNC1Hd3NuMGxrMlBNWlREMUdQWExRcjhSVkYtVkRnWTU2WWVwV3diaEJxNVZ5cWIzVjZpeG5vTW5nVGVIM2QyQzZPeFZoUVNUNXNrTE1FSHNkNHc?oc=5"
+  },
+  {
+   "date": "2026-07-17",
+   "title": "Shashi Tharoor, staff rescued after being trapped inside lift in TVM hotel",
+   "outlet": "Onmanorama",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEhia3drWm91VldlZkk3N0RTSUJBdVFTaVFpY2lLdlZvOGJ1bW50RXN4aHpGM0lTOW5PR3ozXzR3dW5wQkJMSTg0RWNlNzlJR0M5MU03UTU1TWRVUEFZaDdwdEtuaEd5TnUyVDZhWDhRcmtscjlaN3VJS1V2NkkyQjUzSEF1UmlMTFJRVTZPc1dZT3dQYTZqM1ZfS3pxTjFycEZqaHZyZGR6Q3Q1N0NxQ1BPdG9QQy1QZi1RamhQNF9yNVd5?oc=5"
+  },
+  {
+   "date": "2026-07-17",
+   "title": "Video: Shashi Tharoor trapped in hotel lift, rescued by fire team",
+   "outlet": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZk1KVTR5T0laM28xZVpxZlJiR0tIU2RwSUFDTk1fV2lMLXZhdGhKMlJOSi1FdHRINmljMVVOOVRZS0x4NlFfcWVBYUxvUlFyMjk0YUxjbzJZTHBQRW1pYkdxbUlTWlpNSkdiY2dtaEt4Uy10NnhRNVFFTzFSMUhWdWVUcDVxenNYVS1kRTEycThwU04xMUN5anJWOWw2SDZPWENKbGlPLVFrTk5Fa0RNcDJtMU5sRFFCVktvb0Y2MFFEankzdzlwcFdfMTE3bUt1dnBN0gHYAUFVX3lxTFBmTElkR2JVWmExSzBRVTE5djlneTlTVHotamlZUUZBZUNMN25FdV84Rkh6QWl2Q29NMGx0WWhLNURrZG5OUnZOeDFrTTItS05qUGNZM0x1eUR0T1RrZjloN2RiOHVrT1N6RDJ0dm9mZWNtZXFKU3pia2o2M0J5dTQwZGFuZlQtdUc3c3ljZGtUTGZ5dm1TQnBCOHR5MVluYS1TZ2hCdk9FWmdzNldmNlhuNTFUeVlCMi1jN2FDdm84LWhYcDZJVGNhcFFvMkNHQVdFeWE0cnJuMg?oc=5"
+  },
+  {
+   "date": "2026-07-17",
+   "title": "Watch: Shashi Tharoor rescued after Kerala hotel lift gets stuck",
+   "outlet": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU09HWmdnSzZwV0tzV2ZSRGJJQ0FlV3F2ZmVzTC1IZTdJOGRWdGh1dy1nT3JXSDltZUlIeUdBOHV6ekQtRmZ5RkNfX2trRTZ1Z0psc3NuVjFOTFlCUzg4R1hBekpkZkJ1enRKX2FMMVQyb3dlazV0dlVhWmpOZGZKb0YzTENqRDliRXJZSDlyQnpsT1NOd1dGamllU2ptS3JhWks5ckQ4QXFfTjZkRHFETUlKeWs0c3U5ZTlVS2hrMTB3VE55Tk5fY1J4a9IB0AFBVV95cUxQalNYMV9Mcm1ZR19YSFlKOFo4ZGF6V19jZWVGWjdoU2VQeDlRYi1VbklFdUJhQ3Q0VUMtb3ZmZDJnd1A3dnd2OWh6cnY5bDRqTkY2OUJCbFN1dW5pR2M5YTlIVXRpNDR5Q0FpMjBDNlo4LTh6SDkyVTRFLW5iTWJZWmRxVFlnUm1iY3dqSW9qRFdpLVVaZzhJaHBqZzdkamUxeVFrOVJXbkJTU2tqOU5KXzgwalZ3c0FkczFZOUxmaDlDWks0cGNDUUxKcHVuN2Ez?oc=5"
+  },
+  {
+   "date": "2026-07-16",
+   "title": "Thiruvananthapuram MP Shashi Tharoor seeks underground metro along congested stretches",
+   "outlet": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNY3Q1T2JGZmRJdGJIUFpoajBQMUtmOVN6akcxWFN2ZXIzMXhUOGFrS05JOWYyNzJmN180R1FCbW01VlYyQ2Y4YjFRODNMbzFWZ2xNZGdvb3VWbHRxRVQxWVpTZ19ycjc5ODlzQm5KamJzeWVad1ZrMnJjc04zcDBfcVI0b0didjZkc3NVOW1Rc0xZWmRGck1ucnh1VDREaFZVTUw2UnprckF6M0JWa3hqLTBZSWlNdXNoa3JiU3hKeURrUmJodThLYW85THphWkw3S05oSlVmcHp1NXpIT0lIdnZuemIxWUlVcC1GT19B0gH7AUFVX3lxTE1nZFVQTTRNMHRVcnNnWng1Mm9ZUFZmWXBxMThiWGN0RmVIczFnTUFWVFo3ZzFncXI3ZWQ0TWhQTEpDWG1tZExQUzdmYVJqVUYxQWZCQ2tBWTdCRGotYnV2TEY2emtJYlA3OTlhZ25zWVRpdnZWX1l4TnRmTFg5LXI5ZDdrMnJNTDJQdEFXSnlNVVhoMUdYUXVHc1lZWGt1LWhnS0l6Mk9LX09EQi1vZVFkaG5kSHpmNElCazJhZHg0MkY3QWNKOHZXLTQ3UzdKZmdiOXVUSXVSTDNmOXJiUkVtOXpvT2hFN1lkU0RaWGJPVnVJam14STlVUXFR?oc=5"
+  },
+  {
+   "date": "2026-07-16",
+   "title": "Shashi Tharoor urges Kerala CM for metro in Thiruvananthapuram",
+   "outlet": "Metro Rail News",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03RGlabUxfRkhvSTJ3SlpGWWpRdVAtaFF4TXVuTzJ0WUZQV18wVG9MbFRiVzFwZGtsYjVLWk1TRV8teWNfd0FhdnJRTzFFVmpIMW1uY19zeWxrRGVUN2JiSWxZaHVIcGJwZF9nMTYtcmZ6NGs4NzJCaXV2WWhvUzQ?oc=5"
+  }
+ ],
+ "fund": {
+  "source": "https://youthpower.in/mp/shashi-tharoor",
+  "fetched": "2026-12-22",
+  "as_of": "16 December 2026",
+  "allocated": {
+   "crore": 15.4,
+   "works": null
+  },
+  "recommended": {
+   "crore": 11.8,
+   "works": 182
+  },
+  "sanctioned": {
+   "crore": 8.9,
+   "works": 115
+  },
+  "spent": {
+   "crore": 5.9,
+   "works": 83
+  },
+  "completed": 81
+ }
+}

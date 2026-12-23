@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kovalam representatives: report card</title>
+<style>
+:root{color-scheme:light;--page:#f9f9f9;--card:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--base:#c2c2c2;--s1:#257de0;--track:#cce3fd;--mute:#c2c2c2;--sel:#eaf3fe;--warnbg:#fff6e0;--line:rgba(11,11,11,.12)}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0b0b0b;--card:#191919;--ink:#efefef;--ink2:#a6a6a6;--grid:#303030;--base:#474747;--s1:#338ced;--track:#0e3d7e;--mute:#5a5a5a;--sel:#12283f;--warnbg:#2e2510;--line:rgba(255,255,255,.14)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI","Nirmala UI",sans-serif}
+main,header .in{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+header .in{padding-top:28px;padding-bottom:24px;display:grid;grid-template-columns:1fr 250px;gap:32px;align-items:center}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px;letter-spacing:-.01em}
+h2{font-size:21px;margin:0 0 4px;line-height:1.3}
+h3{font-size:16px;margin:0 0 2px}
+p{margin:0 0 10px;max-width:70ch}
+a{color:var(--s1)}
+.sub{color:var(--ink2);font-size:14px}
+.pick{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.pick label{font-size:14px;color:var(--ink2);display:block}
+select,input{font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--base);border-radius:6px;background:var(--card);color:var(--ink);min-width:0;max-width:100%}
+#map path{fill:var(--track);stroke:var(--card);stroke-width:1.5;cursor:pointer}
+#map path:hover{opacity:.75}
+#map path.on{fill:var(--s1)}
+#map path:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.tabs{display:flex;gap:8px;margin:24px 0 20px;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;text-align:left;background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px 10px 0;margin-right:20px;color:var(--ink2);cursor:pointer}
+.tabs button b{display:block;font-size:18px;color:var(--ink)}
+.tabs button[aria-selected=true]{border-color:var(--s1)}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px;margin-bottom:18px}
+section>.sub{margin-bottom:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.two>*{min-width:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px 32px;margin-top:16px}
+.stat .v{font-size:34px;font-weight:600;line-height:1.15}
+.stat .l{font-size:15px}
+.cmp{margin-top:8px;font-size:13px;color:var(--ink2)}
+.row{display:grid;grid-template-columns:var(--lab,170px) 1fr 52px;gap:10px;align-items:center;font-size:14px;padding:4px 0}
+.row .t{height:14px;position:relative}
+.row .f{height:100%;background:var(--s1);border-radius:0 4px 4px 0;min-width:2px}
+.row .n{font-variant-numeric:tabular-nums}
+.row.avg .f{background:var(--mute)}
+.note{background:var(--warnbg);border-radius:8px;padding:12px 14px;font-size:14px;margin-top:14px}
+.src{font-size:13px;color:var(--ink2);margin:14px 0 0}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 8px}
+.filters input{flex:1 1 220px}
+.scroll{overflow:auto;max-height:440px;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--grid)}
+th{position:sticky;top:0;background:var(--card);font-weight:600;white-space:nowrap}
+td.d{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink2)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+.ml{display:block;color:var(--ink2);font-size:13px}
+.theme{padding:14px 0;border-top:1px solid var(--grid)}
+.theme:first-of-type{border-top:0}
+.theme ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+details{margin-top:12px;font-size:14px}
+summary{cursor:pointer;color:var(--s1)}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--card);font-size:13px;padding:6px 10px;border-radius:6px;max-width:280px;display:none;z-index:9}
+svg text{fill:var(--ink2);font-size:12px}
+.gap td:first-child{font-weight:600}
+[hidden]{display:none!important}
+footer{padding:10px 0 48px}
+@media(max-width:760px){header .in,.two{grid-template-columns:1fr}#map{max-width:220px}h1{font-size:25px}section{padding:18px 16px}.row{--lab:118px!important}.tabs button{margin-right:8px}}
+</style>
+</head>
+<body>
+<header><div class="in">
+ <div>
+  <h1>How are Kovalam's representatives doing?</h1>
+  <p>What the constituency's MLA and MP have done in the legislature, the funds they direct, what they declared, and what has been reported. Every figure links to its source.</p>
+  <div class="pick">
+   <div><label for="seg">Assembly constituency</label><select id="seg"></select></div>
+   <div><label for="who">Find a politician</label><input id="who" list="names" placeholder="Name or constituency" autocomplete="off"><datalist id="names"></datalist></div>
+  </div>
+ </div>
+ <figure style="margin:0"><svg id="map" role="group" aria-label="Map of the seven Assembly constituencies in Thiruvananthapuram Lok Sabha seat"></svg><figcaption class="sub">Thiruvananthapuram Lok Sabha seat, 2008 boundaries</figcaption></figure>
+</div></header>
+<main>
+ <div class="tabs" role="tablist"><button role="tab" id="t-mla" aria-controls="p-mla"></button><button role="tab" id="t-mp" aria-controls="p-mp"></button></div>
+ <div id="p-mla" role="tabpanel" aria-labelledby="t-mla"></div>
+ <div id="p-mp" role="tabpanel" aria-labelledby="t-mp"></div>
+ <footer id="foot"></footer>
+</main>
+<div id="tip" role="status"></div>
+<script>
+(()=>{
+const D=/*DATA*/null;
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fd=s=>{const[y,m,d]=s.split('-');return +d+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[m-1]+' '+y};
+const dmy=s=>fd(s.split('-').reverse().join('-'));
+const link=(u,t)=>/^https?:/.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:t;
+const SC={local:'Constituency',state:'Kerala',national:'National'};
+const f0=n=>(+n).toLocaleString('en-IN');
+function bars(rows,{lab='170px',max,unit='',tip}={}){max=max||Math.max(...rows.map(r=>r.n));return `<div style="--lab:${lab}">`+rows.map(r=>`<div class="row ${r.avg?'avg':''}" data-tip="${esc(r.tip||r.l+': '+f0(r.n)+unit)}"><span>${esc(r.l)}</span><span class="t"><span class="f" style="display:block;width:${100*r.n/max}%"></span></span><span class="n">${f0(r.n)}${unit}</span></div>`).join('')+'</div>'+(rows.more?`<p class="sub" style="margin-top:6px">${rows.more}</p>`:'')}
+function stat(l,v,rows,o){return `<div class="stat"><div class="l">${l}</div><div class="v">${v}</div><div class="cmp">${bars(rows,{lab:'104px',...o})}</div></div>`}
+const count=(a,k)=>{const m={};a.forEach(x=>m[x[k]]=(m[x[k]]||0)+1);return Object.entries(m).map(([l,n])=>({l,n})).sort((a,b)=>b.n-a.n||a.l.localeCompare(b.l))};
+function top(rows,n){if(rows.length<=n+1)return rows;const r=rows.slice(n);const o=rows.slice(0,n);o.more=`${r.length} more topics have ${r[0].n==r[r.length-1].n?r[0].n:r[r.length-1].n+' to '+r[0].n} each: use the topic filter below.`;return o}
+function scopeBars(q){return bars(['local','state','national'].filter(k=>q.some(x=>x.scope==k)).map(k=>({l:SC[k],n:q.filter(x=>x.scope==k).length})),{lab:'104px'})}
+function table(id,q,h){const T=count(q,'topic').map(x=>x.l).sort();
+ return `<div class="filters"><input type="search" data-for="${id}" aria-label="Search ${h}" placeholder="Search ${h}"><select data-for="${id}" data-k="scope" aria-label="About"><option value="">Any place</option>${Object.entries(SC).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select><select data-for="${id}" data-k="topic" aria-label="Topic" style="max-width:240px"><option value="">All topics</option>${T.map(t=>`<option>${esc(t)}</option>`).join('')}</select></div><div class="scroll"><table id="${id}"><thead><tr><th>Date</th><th>Subject</th><th>Topic</th><th>About</th></tr></thead><tbody></tbody></table></div><p class="src" id="${id}-n" aria-live="polite"></p>`}
+const TB={};
+function fill(id){const q=TB[id],f={};document.querySelectorAll(`[data-for="${id}"]`).forEach(e=>f[e.dataset.k||'s']=e.value);const s=f.s.toLowerCase();
+ const r=q.filter(x=>(!f.scope||x.scope==f.scope)&&(!f.topic||x.topic==f.topic)&&(!s||(x.title+' '+(x.ml||'')).toLowerCase().includes(s))).sort((a,b)=>b.date.localeCompare(a.date));
+ $('#'+id+' tbody').innerHTML=r.map(x=>`<tr><td class="d">${fd(x.date)}</td><td>${link(x.url,esc(x.title))}${x.ml?`<span class="ml" lang="ml">${esc(x.ml)}</span>`:''}</td><td>${esc(x.topic)}</td><td>${SC[x.scope]}</td></tr>`).join('')||'<tr><td colspan="4">Nothing matches. Clear a filter to see more.</td></tr>';
+ $('#'+id+'-n').textContent=`Showing ${r.length} of ${q.length}.`}
+function strip(ms,mean){const W=960,H=150,B=112,mx=Math.max(...ms.map(m=>m.n)),X=v=>20+v/mx*(W-40),st={};let me;
+ const dots=ms.map(m=>{const k=Math.round(X(m.n)/9);st[k]=(st[k]||0)+1;const y=B-6-(st[k]-1)*9,x=k*9;if(m.me)me=[x,y,m];return `<circle cx="${x}" cy="${y}" r="${m.me?6:4}" fill="var(${m.me||m.peer?'--s1':'--mute'})" ${m.peer&&!m.me?'fill-opacity=".45"':''} stroke="var(--card)" stroke-width="1.5" data-tip="${esc(m.name)}: ${m.n} questions"/>`});
+ const tk=[];const step=mx>240?50:mx>100?25:mx>50?20:10;for(let v=0;v<=mx;v+=step)tk.push(`<text x="${X(v)}" y="${B+18}" text-anchor="middle">${v}</text>`);
+ return `<div style="overflow-x:auto"><svg viewBox="0 -40 ${W} ${H+35}" style="width:100%;min-width:620px" role="img" aria-label="Distribution of questions asked per MLA. ${esc(D.mla.name)}: ${me[2].n}. Average: ${mean.toFixed(0)}."><line x1="10" x2="${W-10}" y1="${B}" y2="${B}" stroke="var(--base)"/>${tk.join('')}<line x1="${X(mean)}" x2="${X(mean)}" y1="-20" y2="${B}" stroke="var(--ink2)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${X(mean)}" y="-26" text-anchor="middle">Average ${mean.toFixed(0)}</text>${dots.join('')}<line x1="${me[0]}" x2="${me[0]}" y1="${me[1]-8}" y2="6" stroke="var(--s1)"/><text x="${me[0]}" y="0" text-anchor="${me[0]<X(mean)?'end':'start'}" style="fill:var(--ink);font-weight:600;font-size:13px">${esc(D.mla.name)} ${me[2].n}</text></svg></div><p class="sub"><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4" fill="var(--s1)" fill-opacity=".45"/></svg> Congress MLA &nbsp; <svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4" fill="var(--mute)"/></svg> Other parties. Each dot is one MLA, placed by the number of questions carrying their name.</p>`}
+function news(n){return `<section><h2>In the news</h2><p class="sub">Grouped and summarised by AI from headlines only, not full articles. ${n.used} of ${n.total} headlines found are used here; the rest are listed below.</p>${n.themes.map(t=>`<div class="theme"><h3>${esc(t.theme)}</h3><p>${esc(t.summary)}</p><ul>${t.items.map(i=>`<li>${link(i.url,esc(i.title))} <span class="sub">${esc(i.outlet)}, ${fd(i.date)}</span></li>`).join('')}</ul></div>`).join('')}<details><summary>Other headlines (${n.rest.length})</summary><ul>${n.rest.map(i=>`<li>${link(i.url,esc(i.title))} <span class="sub">${esc(i.outlet)}, ${fd(i.date)}</span></li>`).join('')}</ul></details><p class="src">Source: Google News search. A headline can match because the article mentions them in passing.${n.withheld?` ${n.withheld} headline is left out because it makes a serious allegation without saying who it is about.`:''}</p></section>`}
+function aff(a){return `<section><h2>Declared to the Election Commission</h2><p class="sub">From the candidate's own ${esc(a.year)} election affidavit, as transcribed by MyNeta. It may be out of date.</p><div class="stats"><div class="stat"><div class="l">Assets</div><div class="v">${a.assets_short}</div></div><div class="stat"><div class="l">Liabilities</div><div class="v">${a.liab_short}</div>${a.liab_note?`<div class="cmp">${esc(a.liab_note)}</div>`:''}</div><div class="stat"><div class="l">Education</div><div class="v" style="font-size:22px;padding-top:9px">${esc(a.education)}</div></div><div class="stat"><div class="l">Criminal cases listed</div><div class="v">${a.cases}</div><div class="cmp">${a.pending} pending, ${a.convicted} ended in conviction</div></div></div><div class="note"><b>Reading the case count.</b> ${esc(a.case_note)}</div><details><summary>What the cases are about</summary><ul>${a.case_groups.map(g=>`<li>${esc(g)}</li>`).join('')}</ul>${a.response?`<p>${esc(a.response.text)} (${link(a.response.url,esc(a.response.outlet))}).</p>`:''}</details><p class="src">Source: ${link(a.source,'MyNeta affidavit page')}, collected ${fd(a.fetched)}.</p></section>`}
+function gaps(r){return `<section><h2>What this page can't tell you yet</h2><div class="scroll" style="max-height:none"><table class="gap"><tbody>${r.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</tbody></table></div></section>`}
+function mla(){const m=D.mla,a=m.asm,p=m.past,me=a.mlas.find(x=>x.me),rk=1+a.mlas.filter(x=>x.n>me.n).length,peers=a.mlas.filter(x=>x.peer),pr=1+peers.filter(x=>x.n>me.n).length;TB.qa=m.qs;const tot=m.fund.works.reduce((s,w)=>s+w.cost_lakh,0);
+ return `<section><h2>This term, since May 2026</h2><p class="sub">16th Kerala Legislative Assembly, question lists dated ${fd(a.first)} to ${fd(a.last)}</p>
+ <div class="stats">${stat('Questions asked',f0(me.n),[{l:'M Vincent',n:me.n},{l:'Congress average',n:Math.round(a.peer_mean),avg:1},{l:'All-MLA average',n:Math.round(a.mean),avg:1}],{lab:'124px'})}<div class="stat"><div class="l">Position among Congress MLAs</div><div class="v">${pr} <span style="font-size:18px;font-weight:400">of ${peers.length}</span></div><div class="cmp">By number of questions; ${rk} of ${a.mlas.length} among all parties. Ministers and presiding officers don't ask questions, so they aren't counted.</div></div><div class="stat"><div class="l">Attendance</div><div class="v" style="font-size:22px;padding-top:9px">Not published yet</div><div class="cmp">PRS has no data for this term so far.</div></div></div>
+ <h3 style="margin-top:26px">Questions per MLA</h3>${strip(a.mlas,a.mean)}
+ <div class="note">The Congress leads the government. Every CPI(M) MLA counted, now in opposition, has ${a.cpm_min} or more questions, so the party comparison is the fairer one. A question often carries several MLAs' names, and each is credited. The count shows activity, not quality or results.</div>
+ <p class="src">Source: counted by script from ${f0(a.total)} questions on the ${link('https://niyamasabha.org/','Kerala Legislature site')}.</p></section>
+ <section><h2>What he has asked about</h2><p class="sub">Titles translated from Malayalam by AI, which also chose the topic and the place each question concerns. Links open the original answer where one is published.</p><div class="two"><div><h3>By topic</h3>${bars(top(count(m.qs,'topic'),8))}</div><div><h3>By place</h3>${scopeBars(m.qs)}</div></div>${table('qa',m.qs,'questions')}</section>
+ <section><h2>Previous term, 2021 to 2026</h2><p class="sub">15th Assembly, ${dmy(p.period[0])} to ${dmy(p.period[1])}</p><div class="stats">${stat('Attendance',p.attendance.value+'%',[{l:'M Vincent',n:p.attendance.value},{l:'Kerala average',n:p.attendance.state,avg:1}],{max:100,unit:'%'})}${stat('Questions asked',f0(p.questions.value),[{l:'M Vincent',n:p.questions.value},{l:'Kerala average',n:p.questions.state,avg:1}])}</div><p class="src">Source: ${link(p.source,'PRS Legislative Research')} (CC BY 4.0). PRS's counting method may differ from the count above, so don't compare the two terms directly.</p></section>
+ <section><h2>Constituency development fund</h2><p class="sub">Works listed on the state's fund portal: ${m.fund.works.length} works, ₹${(tot/100).toFixed(2)} crore, all from 2016 to 2018</p><div class="scroll"><table><thead><tr><th>Work</th><th>Year</th><th>Department</th><th class="r">₹ lakh</th></tr></thead><tbody>${[...m.fund.works].sort((a,b)=>b.cost_lakh-a.cost_lakh).map(w=>`<tr><td>${esc(w.name)}</td><td class="d">${w.year}</td><td>${esc(w.dept)}</td><td class="r">${w.cost_lakh.toFixed(2)}</td></tr>`).join('')}</tbody></table></div><div class="note"><b>This is old and incomplete.</b> The portal lists nothing for him after 2017–18. That is a gap in the published data, not evidence that no work was done.</div><p class="src">Source: ${link(m.fund.source,'LAC-ADS portal, Finance Department')}.</p></section>
+ ${aff(m.aff)}${news(m.news)}${gaps([['Attendance this term','PRS shows no data. The Assembly site has no member-wise attendance page that we found.'],['Fund spending since 2018','Not on the state portal. Some constituencies have it in Assembly answers; otherwise it needs an RTI request.'],['Speeches and debates','Assembly proceedings are not collected yet.'],['Results on the ground','Nothing here measures whether roads, schools or services improved.']])}`}
+function mp(){const m=D.mp,n=m.now,f=m.fund;TB.qm=m.qs;TB.dm=m.debates;const trio=(k,u='')=>[{l:'Tharoor',n:n[k].value},{l:'National average',n:n[k].national,avg:1},{l:'Kerala average',n:n[k].state,avg:1}];
+ const ord=['First Session of 18th LS','Budget Session 2024 of 18th LS','Winter Session 2024','Budget Session 2025','Monsoon Session 2025','Winter Session 2025','Budget Session 2026','Monsoon Session 2026'];
+ const ss=[...n.sessions].sort((a,b)=>ord.indexOf(a.session)-ord.indexOf(b.session)).map(s=>({l:s.session.replace(' of 18th LS','').replace('First Session','First session 2024').replace(' Session',''),n:s.pct}));
+ return `<section><h2>This term, since June 2024</h2><p class="sub">18th Lok Sabha, ${dmy(n.period[0])} to ${dmy(n.period[1])}</p><div class="stats" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))">${stat('Attendance',n.attendance.value+'%',trio('attendance'),{max:100,unit:'%',lab:'120px'})}${stat('Questions asked',n.questions.value,trio('questions'),{lab:'120px'})}${stat('Debates joined',n.debates.value,trio('debates'),{lab:'120px'})}${stat("Private member's bills",n.bills.value,trio('bills'),{lab:'120px'})}</div>
+ <div class="two" style="margin-top:28px"><div><h3>Attendance by session</h3>${bars(ss,{max:100,unit:'%'})}</div><div><h3>Bills he introduced</h3><ul style="padding-left:18px;margin:6px 0;font-size:14px">${m.bills.map(b=>`<li>${esc(b.title)} <span class="sub">${esc(b.status)}</span></li>`).join('')}</ul></div></div><p class="src">Source: ${link(n.source,'PRS Legislative Research')} (CC BY 4.0).</p></section>
+ <section><h2>What he has asked about</h2><p class="sub">Titles are official. AI judged the place each question concerns, from the title alone.</p><div class="two"><div><h3>By ministry</h3>${bars(top(count(m.qs,'topic'),8),{lab:'200px'})}</div><div><h3>By place</h3>${scopeBars(m.qs)}</div></div>${table('qm',m.qs,'questions')}</section>
+ <section><h2>What he has raised in debate</h2><p class="sub">Includes speeches on bills and matters raised for the constituency or state.</p><div style="max-width:460px">${scopeBars(m.debates)}</div>${table('dm',m.debates,'debates')}</section>
+ <section><h2>MP development fund (MPLADS)</h2><p class="sub">Since June 2024, as of ${esc(f.as_of)}</p><div style="max-width:640px">${bars([['Allocated','allocated'],['Recommended by MP','recommended'],['Sanctioned','sanctioned'],['Spent','spent']].map(([l,k])=>({l,n:f[k].crore,tip:`${l}: ₹${f[k].crore} crore`+(f[k].works?` for ${f[k].works} works`:'')})),{unit:' cr'})}</div><p style="margin-top:12px">He has recommended ${f.recommended.works} works. ${f.sanctioned.works} are sanctioned and ${f.completed} are complete. The MP recommends works; the district administration sanctions and carries them out.</p><p class="src">Source: ${link(f.source,'YouthPOWER')}, a third-party tracker. Not yet checked against the ${link('https://mplads.mospi.gov.in/digigov/dashboard.html','official MPLADS dashboard')}.</p></section>
+ ${aff(m.aff)}${news(m.news)}${gaps([['Official fund figures','The MPLADS dashboard could not be read automatically, so the figures above come from a third party.'],['How he voted','Individual votes are not collected yet.'],['Committee work','Committee membership and attendance are not collected yet.'],['Results on the ground','Nothing here measures whether roads, schools or services improved.']])}`}
+let seg='Kovalam';
+function other(){const s=D.segments.find(x=>x.name==seg);return `<section><h2>${esc(s.mla)}, ${esc(seg)}</h2><p>This MLA's report card hasn't been collected yet. The pilot covers Kovalam only. The MP is the same for all seven constituencies on the map.</p><button id="back" style="font:inherit;padding:8px 14px;border-radius:6px;border:1px solid var(--base);background:none;color:var(--ink);cursor:pointer">Show Kovalam</button></section>`}
+function wire(){Object.keys(TB).forEach(id=>{if($('#'+id)){fill(id);document.querySelectorAll(`[data-for="${id}"]`).forEach(e=>e.oninput=()=>fill(id))}});const b=$('#back');if(b)b.onclick=()=>pick('Kovalam')}
+function pick(s){seg=s;const o=D.segments.find(x=>x.name==s);$('#seg').value=s;$('h1').textContent=`How are ${s}'s representatives doing?`;$('#t-mla').innerHTML=`<b>${esc(o.mla)}</b>MLA for ${esc(s)} (${esc(o.party)})`;$('#p-mla').innerHTML=s=='Kovalam'?mla():other();document.querySelectorAll('#map path').forEach(p=>{const on=p.dataset.s==s;p.classList.toggle('on',on);p.setAttribute('aria-pressed',on)});wire()}
+function tab(k){for(const x of['mla','mp']){const on=x==k;$('#t-'+x).setAttribute('aria-selected',on);$('#t-'+x).tabIndex=on?0:-1;$('#p-'+x).hidden=!on}}
+(function(){
+ const P=D.map.flatMap(m=>m.rings.flat()),k=Math.cos(8.45*Math.PI/180),x0=Math.min(...P.map(p=>p[0])),x1=Math.max(...P.map(p=>p[0])),y0=Math.min(...P.map(p=>p[1])),y1=Math.max(...P.map(p=>p[1])),S=240/Math.max((x1-x0)*k,y1-y0);
+ const pt=p=>((p[0]-x0)*k*S+3).toFixed(1)+' '+((y1-p[1])*S+3).toFixed(1);
+ const mp_=$('#map');mp_.setAttribute('viewBox',`0 0 ${((x1-x0)*k*S+6).toFixed(0)} ${((y1-y0)*S+6).toFixed(0)}`);mp_.style.width='100%';mp_.style.maxHeight='230px';
+ mp_.innerHTML=D.segments.map(s=>{const m=D.map.find(x=>+x.no==s.no);return `<path tabindex="0" role="button" aria-label="${esc(s.name)}" data-s="${esc(s.name)}" data-tip="${esc(s.name)}: ${esc(s.mla)} (${esc(s.party)})" d="${m.rings.map(r=>'M'+r.map(pt).join('L')+'Z').join('')}"/>`}).join('');
+ mp_.onclick=e=>{const s=e.target.dataset.s;if(s){pick(s);tab('mla')}};mp_.onkeydown=e=>{if((e.key=='Enter'||e.key==' ')&&e.target.dataset.s){e.preventDefault();pick(e.target.dataset.s);tab('mla')}};
+ $('#seg').innerHTML=[...D.segments].sort((a,b)=>a.name.localeCompare(b.name)).map(s=>`<option>${esc(s.name)}</option>`).join('');$('#seg').onchange=e=>{pick(e.target.value);tab('mla')};
+ const N=[['Shashi Tharoor (MP, Thiruvananthapuram)',null],...D.segments.map(s=>[`${s.mla} (MLA, ${s.name})`,s.name])];$('#names').innerHTML=N.map(n=>`<option value="${esc(n[0])}">`).join('');
+ $('#who').onchange=e=>{const v=e.target.value.trim().toLowerCase();if(!v)return;const h=N.find(n=>n[0].toLowerCase()==v)||N.find(n=>n[0].toLowerCase().includes(v));if(!h){e.target.setCustomValidity('No match in this pilot');e.target.reportValidity();return}if(h[1]){pick(h[1]);tab('mla')}else tab('mp')};$('#who').oninput=e=>e.target.setCustomValidity('');
+ $('#t-mp').innerHTML=`<b>${esc(D.mp.name)}</b>MP for Thiruvananthapuram (INC)`;$('#p-mp').innerHTML=mp();
+ $('#t-mla').onclick=()=>tab('mla');$('#t-mp').onclick=()=>tab('mp');$('.tabs').onkeydown=e=>{if(/Arrow(Left|Right)/.test(e.key)){const n=$('#t-mla').getAttribute('aria-selected')=='true'?'mp':'mla';tab(n);$('#t-'+n).focus()}};
+ $('#foot').innerHTML=`<p class="sub">Built ${D.built}. Numbers are collected by script from the linked sources; AI was used only to translate titles, tag places and summarise headlines. This is an early pilot and has not been independently reviewed. <a href="https://github.com/hafizyunus/NetaReportCard/issues" target="_blank" rel="noopener">Report an error</a>. Map: DataMeet, CC BY 2.5 IN.</p>`;
+ pick('Kovalam');tab(location.hash=='#mp'?'mp':'mla');
+ const T=$('#tip');document.onpointermove=e=>{const t=e.target.closest&&e.target.closest('[data-tip]');if(!t){T.style.display='none';return}T.textContent=t.dataset.tip;T.style.display='block';T.style.left=Math.min(e.clientX+12,innerWidth-T.offsetWidth-8)+'px';T.style.top=Math.min(e.clientY+14,innerHeight-T.offsetHeight-8)+'px'};
+})();
+})();
+</script>
+</body>
+</html>
